@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__swin_tiny__lungmask__s2024",
+  "direction": "K2R",
+  "backbone": "swin_tiny",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 7,
+  "best_val_auc": 0.9977708265918814,
+  "best_val_loss": 0.05350832641124725,
+  "epochs_run": 12,
+  "train_minutes": 5.06,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.98497150997151,
+  "ext_auc": 0.9134749999999998,
+  "finished": "2026-11-15T12:18:32"
+}

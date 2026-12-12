@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__efficientnet_b0__anatoguard__s42",
+  "direction": "K2R",
+  "backbone": "efficientnet_b0",
+  "method": "anatoguard",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 1,
+  "best_val_auc": 0.9948944738072124,
+  "best_val_loss": 0.08425378799438477,
+  "epochs_run": 6,
+  "train_minutes": 1.17,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9858536050843744,
+  "ext_auc": 0.8785041666666666,
+  "finished": "2026-11-14T07:34:33"
+}

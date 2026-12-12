@@ -1,0 +1,18 @@
+\begin{table}
+\caption{RRR-style input-gradient constraint at the matched λ and at higher λ, with LAC only (λ = 0.5) on the same seed(s) as reference (exploratory check added in v1.6; mean over seeds). pen_first / pen_best / pen_last = the run's own training penalty (share of attribution energy outside the lungs: input gradients for RRR, CAM for LAC) at the first epoch, the selected epoch and the last epoch.}
+\label{tab:Table13b_rrr_lambda}
+\begin{tabular}{lllrrrrrrrrrrr}
+\toprule
+direction & backbone & method & lam & n\_seeds & AUC\_test & AUC\_ext\_test & LAR\_test & LAR\_ext\_test & SRI\_test & pen\_first & pen\_best & pen\_last & best\_epoch \\
+\midrule
+K2R & ResNet-50 & LAC only (CAM) & 0.500000 & 1 & 0.981000 & 0.909000 & 0.889000 & 0.738000 & 0.021000 & 0.471000 & 0.052000 & 0.019000 & 5.000000 \\
+K2R & ResNet-50 & RRR (input gradients) & 0.500000 & 1 & 0.984000 & 0.844000 & 0.239000 & 0.201000 & 0.578000 & 0.505000 & 0.624000 & 0.677000 & 4.000000 \\
+K2R & ResNet-50 & RRR (input gradients) & 2.000000 & 1 & 0.982000 & 0.814000 & 0.289000 & 0.272000 & 0.662000 & 0.514000 & 0.465000 & 0.299000 & 9.000000 \\
+K2R & ResNet-50 & RRR (input gradients) & 5.000000 & 1 & 0.972000 & 0.729000 & 0.260000 & 0.339000 & 0.317000 & 0.521000 & 0.193000 & 0.144000 & 10.000000 \\
+R2K & ResNet-50 & LAC only (CAM) & 0.500000 & 1 & 0.983000 & 0.937000 & 0.794000 & 0.720000 & 0.000000 & 0.515000 & 0.137000 & 0.070000 & 5.000000 \\
+R2K & ResNet-50 & RRR (input gradients) & 0.500000 & 1 & 0.962000 & 0.919000 & 0.335000 & 0.386000 & 0.400000 & 0.569000 & 0.472000 & 0.551000 & 4.000000 \\
+R2K & ResNet-50 & RRR (input gradients) & 2.000000 & 1 & 0.948000 & 0.772000 & 0.295000 & 0.347000 & 0.785000 & 0.563000 & 0.545000 & 0.808000 & 2.000000 \\
+R2K & ResNet-50 & RRR (input gradients) & 5.000000 & 1 & 0.901000 & 0.799000 & 0.088000 & 0.124000 & 0.274000 & 0.568000 & 0.816000 & 0.770000 & 5.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}

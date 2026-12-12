@@ -1,0 +1,15 @@
+# Versions used for the reported runs (Google Colab, NVIDIA Tesla T4, Python 3.13).
+# The notebook installs the last four packages itself; torch, torchvision, numpy, pandas,
+# scipy, scikit-learn and matplotlib come preinstalled on Colab.
+torch==2.14.1
+torchvision
+numpy==2.4.6
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+timm==1.0.31
+torchxrayvision>=1.2.0
+pydicom>=2.4
+kagglehub>=0.3.0

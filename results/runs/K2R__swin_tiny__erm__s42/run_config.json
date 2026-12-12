@@ -1,0 +1,11 @@
+{
+  "run_id": "K2R__swin_tiny__erm__s42",
+  "direction": "K2R",
+  "backbone": "swin_tiny",
+  "method": "erm",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2
+}

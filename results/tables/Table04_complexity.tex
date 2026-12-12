@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Backbone complexity: parameters, FLOPs and batch-1 latency.}
+\label{tab:Table04_complexity}
+\begin{tabular}{lllrrrrl}
+\toprule
+Backbone & Family & timm\_id & Params\_M & GFLOPs & GMACs & Latency\_ms & Device \\
+\midrule
+ResNet-50 & CNN & resnet50.a1\_in1k & 23.520000 & 8.170000 & 4.090000 & 7.310000 & cuda \\
+DenseNet-121 & CNN & densenet121.tv\_in1k & 6.960000 & 5.670000 & 2.830000 & 24.550000 & cuda \\
+EfficientNet-B0 & CNN (mobile) & efficientnet\_b0.ra\_in1k & 4.010000 & 0.770000 & 0.380000 & 10.430000 & cuda \\
+MobileNetV2 & CNN (mobile) & mobilenetv2\_100.ra\_in1k & 2.230000 & 0.600000 & 0.300000 & 7.000000 & cuda \\
+ConvNeXt-T & Modern CNN & convnext\_tiny.fb\_in1k & 27.820000 & 8.910000 & 4.450000 & 7.180000 & cuda \\
+Swin-T & Vision Transformer & swin\_tiny\_patch4\_window7\_224.ms\_in1k & 27.520000 & 8.980000 & 4.490000 & 17.500000 & cuda \\
+\bottomrule
+\end{tabular}
+\end{table}

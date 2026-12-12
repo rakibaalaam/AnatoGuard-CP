@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__densenet121__anatoguard__s1337",
+  "direction": "R2K",
+  "backbone": "densenet121",
+  "method": "anatoguard",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 1,
+  "best_val_auc": 0.9762777777777778,
+  "best_val_loss": 0.19136415421962738,
+  "epochs_run": 6,
+  "train_minutes": 1.87,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.979376388888889,
+  "ext_auc": 0.8524873986412447,
+  "finished": "2026-11-14T10:33:21"
+}

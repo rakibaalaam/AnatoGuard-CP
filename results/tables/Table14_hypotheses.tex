@@ -1,0 +1,15 @@
+\begin{table}
+\caption{Pre-registered hypotheses H1–H5: outcome of paired Wilcoxon tests. For H5 the mean_* columns give the smallest labelled target budget n (both classes) whose conformal quantile is finite and whose mean coverage reaches 1 − α − 0.01; budgets with an infinite quantile (full sets, trivial coverage) are excluded.}
+\label{tab:Table14_hypotheses}
+\begin{tabular}{llrrrrrll}
+\toprule
+Hypothesis & Statement & n\_pairs & mean\_ERM & mean\_AnatoGuard & delta & p & Supported & Note \\
+\midrule
+H1 & AnatoGuard increases lung attribution (LAR, internal test) & 36.000000 & 0.439000 & 0.877600 & 0.438600 & 0.000000 & Yes &  \\
+H2 & AnatoGuard lowers shortcut reliance (SRI, internal test) & 36.000000 & 0.613100 & 0.083900 & -0.529300 & 0.000000 & Yes & SRI is clipped at 0; Table12 also gives the unclipped SRI\_raw and AUC\_occ \\
+H3 & AnatoGuard improves external AUROC (both directions) & 36.000000 & 0.912000 & 0.899400 & -0.012600 & 0.079700 & No & raw AUROC; Table17 gives the view-matched AUROC on RSNA \\
+H4 & AnatoGuard shrinks the external conformal coverage gap (α=0.10) & 36.000000 & 0.305700 & 0.305000 & -0.000700 & 0.968700 & No &  \\
+H5 & Few-shot target recalibration restores nominal coverage (α=0.10) & NaN & 18.000000 & 18.000000 & NaN & NaN & Yes & mean\_* = smallest labelled target budget n (both classes) with a finite quantile; referral rate at that n: ERM 26\%, AnatoGuard 30\% \\
+\bottomrule
+\end{tabular}
+\end{table}

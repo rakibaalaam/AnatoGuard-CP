@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__swin_tiny__lungmask__s1337",
+  "direction": "R2K",
+  "backbone": "swin_tiny",
+  "method": "lungmask",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2
+}

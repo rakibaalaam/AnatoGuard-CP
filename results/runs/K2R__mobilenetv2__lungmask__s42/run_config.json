@@ -1,0 +1,11 @@
+{
+  "run_id": "K2R__mobilenetv2__lungmask__s42",
+  "direction": "K2R",
+  "backbone": "mobilenetv2",
+  "method": "lungmask",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2
+}

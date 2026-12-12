@@ -1,0 +1,432 @@
+[2026-11-14 06:51:57] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-14 06:55:00] kermany: shard 1/12 done (44s)
+[2026-11-14 06:55:36] kermany: shard 2/12 done (36s)
+[2026-11-14 06:56:11] kermany: shard 3/12 done (35s)
+[2026-11-14 06:56:40] kermany: shard 4/12 done (29s)
+[2026-11-14 06:57:10] kermany: shard 5/12 done (29s)
+[2026-11-14 06:57:39] kermany: shard 6/12 done (30s)
+[2026-11-14 06:58:08] kermany: shard 7/12 done (29s)
+[2026-11-14 06:58:37] kermany: shard 8/12 done (28s)
+[2026-11-14 06:59:06] kermany: shard 9/12 done (29s)
+[2026-11-14 06:59:35] kermany: shard 10/12 done (29s)
+[2026-11-14 07:00:09] kermany: shard 11/12 done (34s)
+[2026-11-14 07:00:31] kermany: shard 12/12 done (22s)
+[2026-11-14 07:00:37] kermany: mask QC fallback for 9/5856 images
+[2026-11-14 07:01:41] rsna: shard 1/16 done (36s)
+[2026-11-14 07:02:12] rsna: shard 2/16 done (32s)
+[2026-11-14 07:02:45] rsna: shard 3/16 done (33s)
+[2026-11-14 07:03:21] rsna: shard 4/16 done (36s)
+[2026-11-14 07:03:52] rsna: shard 5/16 done (32s)
+[2026-11-14 07:04:25] rsna: shard 6/16 done (33s)
+[2026-11-14 07:05:00] rsna: shard 7/16 done (35s)
+[2026-11-14 07:05:32] rsna: shard 8/16 done (32s)
+[2026-11-14 07:06:04] rsna: shard 9/16 done (32s)
+[2026-11-14 07:06:39] rsna: shard 10/16 done (35s)
+[2026-11-14 07:07:12] rsna: shard 11/16 done (33s)
+[2026-11-14 07:07:43] rsna: shard 12/16 done (32s)
+[2026-11-14 07:08:17] rsna: shard 13/16 done (34s)
+[2026-11-14 07:08:52] rsna: shard 14/16 done (34s)
+[2026-11-14 07:09:23] rsna: shard 15/16 done (31s)
+[2026-11-14 07:09:57] rsna: shard 16/16 done (33s)
+[2026-11-14 07:10:06] rsna: mask QC fallback for 20/8000 images
+[2026-11-14 07:10:57] RSNA DICOM metadata added | view: {'PA': 4227, 'AP': 3773}
+[2026-11-14 07:11:29] START  K2R__resnet50__erm__s42
+[2026-11-14 07:16:10] DONE   K2R__resnet50__erm__s42 | best ep 8 | val 0.9994 | test AUC 0.9888 | ext AUC 0.9107 | 3.33 min
+[2026-11-14 07:16:12] START  K2R__resnet50__anatoguard__s42
+[2026-11-14 07:23:04] DONE   K2R__resnet50__anatoguard__s42 | best ep 11 | val 0.9989 | test AUC 0.9877 | ext AUC 0.8728 | 4.01 min
+[2026-11-14 07:23:07] START  K2R__densenet121__erm__s42
+[2026-11-14 07:27:46] DONE   K2R__densenet121__erm__s42 | best ep 7 | val 0.9995 | test AUC 0.9945 | ext AUC 0.9301 | 4.11 min
+[2026-11-14 07:27:47] START  K2R__densenet121__anatoguard__s42
+[2026-11-14 07:31:03] DONE   K2R__densenet121__anatoguard__s42 | best ep 3 | val 0.9989 | test AUC 0.9693 | ext AUC 0.8817 | 2.84 min
+[2026-11-14 07:31:05] START  K2R__efficientnet_b0__erm__s42
+[2026-11-14 07:33:11] DONE   K2R__efficientnet_b0__erm__s42 | best ep 1 | val 0.9993 | test AUC 0.9888 | ext AUC 0.9118 | 1.59 min
+[2026-11-14 07:33:11] START  K2R__efficientnet_b0__anatoguard__s42
+[2026-11-14 07:34:33] DONE   K2R__efficientnet_b0__anatoguard__s42 | best ep 1 | val 0.9949 | test AUC 0.9859 | ext AUC 0.8785 | 1.17 min
+[2026-11-14 07:34:35] START  K2R__mobilenetv2__erm__s42
+[2026-11-14 07:36:57] DONE   K2R__mobilenetv2__erm__s42 | best ep 12 | val 0.9991 | test AUC 0.9864 | ext AUC 0.9302 | 2.12 min
+[2026-11-14 07:36:58] START  K2R__mobilenetv2__anatoguard__s42
+[2026-11-14 07:39:19] DONE   K2R__mobilenetv2__anatoguard__s42 | best ep 12 | val 0.9984 | test AUC 0.9472 | ext AUC 0.8864 | 2.18 min
+[2026-11-14 07:39:22] START  K2R__convnext_tiny__erm__s42
+[2026-11-14 07:44:26] DONE   K2R__convnext_tiny__erm__s42 | best ep 3 | val 0.9987 | test AUC 0.9931 | ext AUC 0.9157 | 3.06 min
+[2026-11-14 07:44:28] START  K2R__convnext_tiny__anatoguard__s42
+[2026-11-14 07:55:30] DONE   K2R__convnext_tiny__anatoguard__s42 | best ep 10 | val 0.9996 | test AUC 0.9608 | ext AUC 0.8886 | 5.5 min
+[2026-11-14 07:55:54] START  K2R__swin_tiny__erm__s42
+[2026-11-14 08:01:01] DONE   K2R__swin_tiny__erm__s42 | best ep 1 | val 0.9977 | test AUC 0.9903 | ext AUC 0.8824 | 2.7 min
+[2026-11-14 08:01:02] START  K2R__swin_tiny__anatoguard__s42
+[2026-11-14 08:14:03] DONE   K2R__swin_tiny__anatoguard__s42 | best ep 10 | val 0.9975 | test AUC 0.9458 | ext AUC 0.8833 | 6.99 min
+[2026-11-14 08:14:06] START  R2K__resnet50__erm__s42
+[2026-11-14 08:19:01] DONE   R2K__resnet50__erm__s42 | best ep 4 | val 0.9743 | test AUC 0.9742 | ext AUC 0.9011 | 2.0 min
+[2026-11-14 08:19:02] START  R2K__resnet50__anatoguard__s42
+[2026-11-14 08:26:14] DONE   R2K__resnet50__anatoguard__s42 | best ep 8 | val 0.9820 | test AUC 0.9822 | ext AUC 0.8934 | 3.05 min
+[2026-11-14 08:26:15] START  R2K__densenet121__erm__s42
+[2026-11-14 08:28:53] DONE   R2K__densenet121__erm__s42 | best ep 2 | val 0.9734 | test AUC 0.9794 | ext AUC 0.9625 | 2.08 min
+[2026-11-14 08:28:53] START  R2K__densenet121__anatoguard__s42
+[2026-11-14 08:33:24] DONE   R2K__densenet121__anatoguard__s42 | best ep 7 | val 0.9756 | test AUC 0.9840 | ext AUC 0.9400 | 3.73 min
+[2026-11-14 08:33:25] START  R2K__efficientnet_b0__erm__s42
+[2026-11-14 08:34:42] DONE   R2K__efficientnet_b0__erm__s42 | best ep 2 | val 0.9756 | test AUC 0.9803 | ext AUC 0.9251 | 1.1 min
+[2026-11-14 08:34:43] START  R2K__efficientnet_b0__anatoguard__s42
+[2026-11-14 08:36:28] DONE   R2K__efficientnet_b0__anatoguard__s42 | best ep 4 | val 0.9779 | test AUC 0.9782 | ext AUC 0.8992 | 1.56 min
+[2026-11-14 08:36:29] START  R2K__mobilenetv2__erm__s42
+[2026-11-14 08:37:49] DONE   R2K__mobilenetv2__erm__s42 | best ep 5 | val 0.9775 | test AUC 0.9779 | ext AUC 0.8591 | 1.18 min
+[2026-11-14 08:37:49] START  R2K__mobilenetv2__anatoguard__s42
+[2026-11-14 08:39:16] DONE   R2K__mobilenetv2__anatoguard__s42 | best ep 5 | val 0.9690 | test AUC 0.9747 | ext AUC 0.8899 | 1.29 min
+[2026-11-14 08:39:18] START  R2K__convnext_tiny__erm__s42
+[2026-11-14 08:44:45] DONE   R2K__convnext_tiny__erm__s42 | best ep 3 | val 0.9763 | test AUC 0.9829 | ext AUC 0.9405 | 2.48 min
+[2026-11-14 08:44:46] START  R2K__convnext_tiny__anatoguard__s42
+[2026-11-14 08:50:41] DONE   R2K__convnext_tiny__anatoguard__s42 | best ep 4 | val 0.9812 | test AUC 0.9817 | ext AUC 0.9245 | 2.94 min
+[2026-11-14 08:50:43] START  R2K__swin_tiny__erm__s42
+[2026-11-14 09:00:54] DONE   R2K__swin_tiny__erm__s42 | best ep 8 | val 0.9850 | test AUC 0.9860 | ext AUC 0.9658 | 5.24 min
+[2026-11-14 09:00:55] START  R2K__swin_tiny__anatoguard__s42
+[2026-11-14 09:11:26] DONE   R2K__swin_tiny__anatoguard__s42 | best ep 9 | val 0.9778 | test AUC 0.9833 | ext AUC 0.9507 | 5.85 min
+[2026-11-14 09:11:29] START  K2R__resnet50__erm__s1337
+[2026-11-14 09:16:31] DONE   K2R__resnet50__erm__s1337 | best ep 5 | val 0.9991 | test AUC 0.9928 | ext AUC 0.9083 | 2.57 min
+[2026-11-14 09:16:32] START  K2R__resnet50__anatoguard__s1337
+[2026-11-14 09:24:05] DONE   K2R__resnet50__anatoguard__s1337 | best ep 14 | val 0.9989 | test AUC 0.9790 | ext AUC 0.9146 | 4.08 min
+[2026-11-14 09:24:06] START  K2R__densenet121__erm__s1337
+[2026-11-14 09:29:02] DONE   K2R__densenet121__erm__s1337 | best ep 6 | val 0.9994 | test AUC 0.9963 | ext AUC 0.9428 | 4.14 min
+[2026-11-14 09:29:03] START  K2R__densenet121__anatoguard__s1337
+[2026-11-14 09:32:45] DONE   K2R__densenet121__anatoguard__s1337 | best ep 4 | val 0.9992 | test AUC 0.9841 | ext AUC 0.9311 | 3.18 min
+[2026-11-14 09:32:45] START  K2R__efficientnet_b0__erm__s1337
+[2026-11-14 09:34:57] DONE   K2R__efficientnet_b0__erm__s1337 | best ep 6 | val 0.9994 | test AUC 0.9799 | ext AUC 0.9288 | 1.99 min
+[2026-11-14 09:34:57] START  K2R__efficientnet_b0__anatoguard__s1337
+[2026-11-14 09:38:07] DONE   K2R__efficientnet_b0__anatoguard__s1337 | best ep 11 | val 0.9996 | test AUC 0.9603 | ext AUC 0.8013 | 2.92 min
+[2026-11-14 09:38:08] START  K2R__mobilenetv2__erm__s1337
+[2026-11-14 09:40:17] DONE   K2R__mobilenetv2__erm__s1337 | best ep 11 | val 0.9994 | test AUC 0.9818 | ext AUC 0.9215 | 1.97 min
+[2026-11-14 09:40:18] START  K2R__mobilenetv2__anatoguard__s1337
+[2026-11-14 09:42:21] DONE   K2R__mobilenetv2__anatoguard__s1337 | best ep 8 | val 0.9994 | test AUC 0.9639 | ext AUC 0.9024 | 1.89 min
+[2026-11-14 09:42:23] START  K2R__convnext_tiny__erm__s1337
+[2026-11-14 09:49:36] DONE   K2R__convnext_tiny__erm__s1337 | best ep 6 | val 0.9987 | test AUC 0.9937 | ext AUC 0.9080 | 3.82 min
+[2026-11-14 09:49:38] START  K2R__convnext_tiny__anatoguard__s1337
+[2026-11-14 09:57:36] DONE   K2R__convnext_tiny__anatoguard__s1337 | best ep 6 | val 0.9985 | test AUC 0.9661 | ext AUC 0.8936 | 4.05 min
+[2026-11-14 09:57:37] START  K2R__swin_tiny__erm__s1337
+[2026-11-14 10:02:32] DONE   K2R__swin_tiny__erm__s1337 | best ep 1 | val 0.9974 | test AUC 0.9917 | ext AUC 0.8367 | 2.7 min
+[2026-11-14 10:02:33] START  K2R__swin_tiny__anatoguard__s1337
+[2026-11-14 10:14:08] DONE   K2R__swin_tiny__anatoguard__s1337 | best ep 10 | val 0.9982 | test AUC 0.9683 | ext AUC 0.8842 | 6.98 min
+[2026-11-14 10:14:11] START  R2K__resnet50__erm__s1337
+[2026-11-14 10:21:19] DONE   R2K__resnet50__erm__s1337 | best ep 9 | val 0.9758 | test AUC 0.9783 | ext AUC 0.8517 | 3.11 min
+[2026-11-14 10:21:20] START  R2K__resnet50__anatoguard__s1337
+[2026-11-14 10:28:04] DONE   R2K__resnet50__anatoguard__s1337 | best ep 8 | val 0.9800 | test AUC 0.9836 | ext AUC 0.9156 | 3.06 min
+[2026-11-14 10:28:05] START  R2K__densenet121__erm__s1337
+[2026-11-14 10:30:58] DONE   R2K__densenet121__erm__s1337 | best ep 3 | val 0.9811 | test AUC 0.9844 | ext AUC 0.9062 | 2.39 min
+[2026-11-14 10:30:59] START  R2K__densenet121__anatoguard__s1337
+[2026-11-14 10:33:21] DONE   R2K__densenet121__anatoguard__s1337 | best ep 1 | val 0.9763 | test AUC 0.9794 | ext AUC 0.8525 | 1.87 min
+[2026-11-14 10:33:21] START  R2K__efficientnet_b0__erm__s1337
+[2026-11-14 10:34:51] DONE   R2K__efficientnet_b0__erm__s1337 | best ep 3 | val 0.9794 | test AUC 0.9788 | ext AUC 0.8895 | 1.26 min
+[2026-11-14 10:34:52] START  R2K__efficientnet_b0__anatoguard__s1337
+[2026-11-14 10:36:29] DONE   R2K__efficientnet_b0__anatoguard__s1337 | best ep 3 | val 0.9789 | test AUC 0.9794 | ext AUC 0.9299 | 1.36 min
+[2026-11-14 10:36:29] START  R2K__mobilenetv2__erm__s1337
+[2026-11-15 02:04:16] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-15 02:04:31] Loaded cache kermany: (5856, 256, 256)
+[2026-11-15 02:04:41] Loaded cache rsna: (8000, 256, 256)
+[2026-11-15 02:05:23] START  R2K__mobilenetv2__erm__s1337
+[2026-11-15 02:07:23] DONE   R2K__mobilenetv2__erm__s1337 | best ep 6 | val 0.9768 | test AUC 0.9748 | ext AUC 0.8859 | 1.65 min
+[2026-11-15 02:07:23] START  R2K__mobilenetv2__anatoguard__s1337
+[2026-11-15 02:08:55] DONE   R2K__mobilenetv2__anatoguard__s1337 | best ep 6 | val 0.9754 | test AUC 0.9792 | ext AUC 0.8435 | 1.39 min
+[2026-11-15 02:08:59] START  R2K__convnext_tiny__erm__s1337
+[2026-11-15 02:12:35] DONE   R2K__convnext_tiny__erm__s1337 | best ep 3 | val 0.9815 | test AUC 0.9866 | ext AUC 0.9381 | 2.7 min
+[2026-11-15 02:12:36] START  R2K__convnext_tiny__anatoguard__s1337
+[2026-11-15 02:16:45] DONE   R2K__convnext_tiny__anatoguard__s1337 | best ep 5 | val 0.9785 | test AUC 0.9868 | ext AUC 0.9688 | 3.17 min
+[2026-11-15 02:16:52] START  R2K__swin_tiny__erm__s1337
+[2026-11-15 02:20:43] DONE   R2K__swin_tiny__erm__s1337 | best ep 2 | val 0.9786 | test AUC 0.9791 | ext AUC 0.9516 | 2.73 min
+[2026-11-15 02:20:44] START  R2K__swin_tiny__anatoguard__s1337
+[2026-11-15 02:24:53] DONE   R2K__swin_tiny__anatoguard__s1337 | best ep 2 | val 0.9750 | test AUC 0.9795 | ext AUC 0.9161 | 2.82 min
+[2026-11-15 02:24:57] START  K2R__resnet50__erm__s2024
+[2026-11-15 02:31:10] DONE   K2R__resnet50__erm__s2024 | best ep 9 | val 0.9989 | test AUC 0.9899 | ext AUC 0.9192 | 3.51 min
+[2026-11-15 02:31:12] START  K2R__resnet50__anatoguard__s2024
+[2026-11-15 02:37:32] DONE   K2R__resnet50__anatoguard__s2024 | best ep 9 | val 0.9992 | test AUC 0.9857 | ext AUC 0.8935 | 3.69 min
+[2026-11-15 02:37:34] START  K2R__densenet121__erm__s2024
+[2026-11-15 02:40:08] DONE   K2R__densenet121__erm__s2024 | best ep 1 | val 0.9975 | test AUC 0.9810 | ext AUC 0.8781 | 2.07 min
+[2026-11-15 02:40:08] START  K2R__densenet121__anatoguard__s2024
+[2026-11-15 02:44:27] DONE   K2R__densenet121__anatoguard__s2024 | best ep 6 | val 0.9987 | test AUC 0.9661 | ext AUC 0.8940 | 3.85 min
+[2026-11-15 02:44:29] START  K2R__efficientnet_b0__erm__s2024
+[2026-11-15 02:47:22] DONE   K2R__efficientnet_b0__erm__s2024 | best ep 7 | val 0.9988 | test AUC 0.9833 | ext AUC 0.9349 | 2.48 min
+[2026-11-15 02:47:22] START  K2R__efficientnet_b0__anatoguard__s2024
+[2026-11-15 02:50:06] DONE   K2R__efficientnet_b0__anatoguard__s2024 | best ep 8 | val 0.9999 | test AUC 0.9726 | ext AUC 0.8436 | 2.5 min
+[2026-11-15 02:50:07] START  K2R__mobilenetv2__erm__s2024
+[2026-11-15 02:52:08] DONE   K2R__mobilenetv2__erm__s2024 | best ep 9 | val 0.9991 | test AUC 0.9831 | ext AUC 0.9340 | 1.85 min
+[2026-11-15 02:52:09] START  K2R__mobilenetv2__anatoguard__s2024
+[2026-11-15 02:54:12] DONE   K2R__mobilenetv2__anatoguard__s2024 | best ep 8 | val 0.9977 | test AUC 0.9650 | ext AUC 0.8966 | 1.9 min
+[2026-11-15 02:54:13] START  K2R__convnext_tiny__erm__s2024
+[2026-11-15 03:01:49] DONE   K2R__convnext_tiny__erm__s2024 | best ep 9 | val 0.9983 | test AUC 0.9910 | ext AUC 0.9087 | 4.77 min
+[2026-11-15 03:01:50] START  K2R__convnext_tiny__anatoguard__s2024
+[2026-11-15 03:10:39] DONE   K2R__convnext_tiny__anatoguard__s2024 | best ep 14 | val 0.9973 | test AUC 0.9633 | ext AUC 0.8846 | 5.41 min
+[2026-11-15 03:10:40] START  K2R__swin_tiny__erm__s2024
+[2026-11-15 03:18:35] DONE   K2R__swin_tiny__erm__s2024 | best ep 7 | val 0.9980 | test AUC 0.9854 | ext AUC 0.8791 | 5.23 min
+[2026-11-15 03:18:36] START  K2R__swin_tiny__anatoguard__s2024
+[2026-11-15 03:29:55] DONE   K2R__swin_tiny__anatoguard__s2024 | best ep 10 | val 0.9972 | test AUC 0.9724 | ext AUC 0.9156 | 6.85 min
+[2026-11-15 03:29:58] START  R2K__resnet50__erm__s2024
+[2026-11-15 03:34:52] DONE   R2K__resnet50__erm__s2024 | best ep 8 | val 0.9766 | test AUC 0.9774 | ext AUC 0.9217 | 2.85 min
+[2026-11-15 03:34:53] START  R2K__resnet50__anatoguard__s2024
+[2026-11-15 03:39:47] DONE   R2K__resnet50__anatoguard__s2024 | best ep 9 | val 0.9797 | test AUC 0.9788 | ext AUC 0.8846 | 3.24 min
+[2026-11-15 03:39:48] START  R2K__densenet121__erm__s2024
+[2026-11-15 03:42:58] DONE   R2K__densenet121__erm__s2024 | best ep 4 | val 0.9807 | test AUC 0.9840 | ext AUC 0.9410 | 2.66 min
+[2026-11-15 03:42:59] START  R2K__densenet121__anatoguard__s2024
+[2026-11-15 03:47:10] DONE   R2K__densenet121__anatoguard__s2024 | best ep 7 | val 0.9814 | test AUC 0.9889 | ext AUC 0.9335 | 3.69 min
+[2026-11-15 03:47:10] START  R2K__efficientnet_b0__erm__s2024
+[2026-11-15 03:48:27] DONE   R2K__efficientnet_b0__erm__s2024 | best ep 2 | val 0.9789 | test AUC 0.9816 | ext AUC 0.8627 | 1.09 min
+[2026-11-15 03:48:28] START  R2K__efficientnet_b0__anatoguard__s2024
+[2026-11-15 03:50:11] DONE   R2K__efficientnet_b0__anatoguard__s2024 | best ep 4 | val 0.9811 | test AUC 0.9863 | ext AUC 0.9044 | 1.53 min
+[2026-11-15 03:50:12] START  R2K__mobilenetv2__erm__s2024
+[2026-11-15 03:51:37] DONE   R2K__mobilenetv2__erm__s2024 | best ep 6 | val 0.9797 | test AUC 0.9772 | ext AUC 0.8687 | 1.27 min
+[2026-11-15 03:51:38] START  R2K__mobilenetv2__anatoguard__s2024
+[2026-11-15 03:53:06] DONE   R2K__mobilenetv2__anatoguard__s2024 | best ep 5 | val 0.9762 | test AUC 0.9786 | ext AUC 0.8874 | 1.33 min
+[2026-11-15 03:53:08] START  R2K__convnext_tiny__erm__s2024
+[2026-11-15 03:56:53] DONE   R2K__convnext_tiny__erm__s2024 | best ep 2 | val 0.9844 | test AUC 0.9880 | ext AUC 0.9304 | 2.14 min
+[2026-11-15 03:56:55] START  R2K__convnext_tiny__anatoguard__s2024
+[2026-11-15 04:03:11] DONE   R2K__convnext_tiny__anatoguard__s2024 | best ep 7 | val 0.9814 | test AUC 0.9862 | ext AUC 0.9503 | 3.81 min
+[2026-11-15 04:03:13] START  R2K__swin_tiny__erm__s2024
+[2026-11-15 04:13:19] DONE   R2K__swin_tiny__erm__s2024 | best ep 9 | val 0.9842 | test AUC 0.9864 | ext AUC 0.9470 | 5.47 min
+[2026-11-15 04:13:21] START  R2K__swin_tiny__anatoguard__s2024
+[2026-11-15 04:22:27] DONE   R2K__swin_tiny__anatoguard__s2024 | best ep 11 | val 0.9821 | test AUC 0.9866 | ext AUC 0.9488 | 6.04 min
+[2026-11-15 04:22:30] START  K2R__resnet50__lungmask__s42
+[2026-11-15 04:29:16] DONE   K2R__resnet50__lungmask__s42 | best ep 12 | val 0.9991 | test AUC 0.9942 | ext AUC 0.9367 | 3.81 min
+[2026-11-15 04:29:17] START  K2R__resnet50__lac__s42
+[2026-11-15 04:34:43] DONE   K2R__resnet50__lac__s42 | best ep 5 | val 0.9990 | test AUC 0.9810 | ext AUC 0.9092 | 2.53 min
+[2026-11-15 04:34:45] START  K2R__resnet50__ccbs__s42
+[2026-11-15 04:39:21] DONE   K2R__resnet50__ccbs__s42 | best ep 3 | val 0.9968 | test AUC 0.9875 | ext AUC 0.8901 | 2.09 min
+[2026-11-15 04:39:23] START  R2K__resnet50__lungmask__s42
+[2026-11-15 04:46:01] DONE   R2K__resnet50__lungmask__s42 | best ep 11 | val 0.9866 | test AUC 0.9848 | ext AUC 0.9122 | 3.36 min
+[2026-11-15 04:46:02] START  R2K__resnet50__lac__s42
+[2026-11-15 04:50:09] DONE   R2K__resnet50__lac__s42 | best ep 5 | val 0.9793 | test AUC 0.9826 | ext AUC 0.9369 | 2.24 min
+[2026-11-15 04:50:10] START  R2K__resnet50__ccbs__s42
+[2026-11-15 04:56:26] DONE   R2K__resnet50__ccbs__s42 | best ep 10 | val 0.9839 | test AUC 0.9810 | ext AUC 0.8665 | 3.44 min
+[2026-11-15 04:56:28] START  K2R__resnet50__lungmask__s1337
+[2026-11-15 05:03:10] DONE   K2R__resnet50__lungmask__s1337 | best ep 13 | val 0.9992 | test AUC 0.9927 | ext AUC 0.9394 | 3.83 min
+[2026-11-15 05:03:11] START  K2R__resnet50__lac__s1337
+[2026-11-15 05:08:29] DONE   K2R__resnet50__lac__s1337 | best ep 6 | val 0.9987 | test AUC 0.9747 | ext AUC 0.8637 | 2.82 min
+[2026-11-15 05:08:30] START  K2R__resnet50__ccbs__s1337
+[2026-11-15 05:14:04] DONE   K2R__resnet50__ccbs__s1337 | best ep 7 | val 0.9984 | test AUC 0.9879 | ext AUC 0.9254 | 3.18 min
+[2026-11-15 05:14:07] START  R2K__resnet50__lungmask__s1337
+[2026-11-15 05:20:07] DONE   R2K__resnet50__lungmask__s1337 | best ep 11 | val 0.9855 | test AUC 0.9850 | ext AUC 0.9396 | 3.41 min
+[2026-11-15 05:20:08] START  R2K__resnet50__lac__s1337
+[2026-11-15 05:25:43] DONE   R2K__resnet50__lac__s1337 | best ep 8 | val 0.9861 | test AUC 0.9842 | ext AUC 0.8911 | 2.96 min
+[2026-11-15 05:25:44] START  R2K__resnet50__ccbs__s1337
+[2026-11-15 05:30:43] DONE   R2K__resnet50__ccbs__s1337 | best ep 7 | val 0.9756 | test AUC 0.9819 | ext AUC 0.8394 | 2.8 min
+[2026-11-15 05:30:45] START  K2R__resnet50__lungmask__s2024
+[2026-11-15 05:38:24] DONE   K2R__resnet50__lungmask__s2024 | best ep 12 | val 0.9989 | test AUC 0.9917 | ext AUC 0.9393 | 3.89 min
+[2026-11-15 05:38:26] START  K2R__resnet50__lac__s2024
+[2026-11-15 09:44:48] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-15 09:44:55] Loaded cache kermany: (5856, 256, 256)
+[2026-11-15 09:45:05] Loaded cache rsna: (8000, 256, 256)
+[2026-11-15 09:45:55] START  K2R__resnet50__lac__s2024
+[2026-11-15 09:50:30] DONE   K2R__resnet50__lac__s2024 | best ep 8 | val 0.9990 | test AUC 0.9812 | ext AUC 0.8829 | 3.35 min
+[2026-11-15 09:50:32] START  K2R__resnet50__ccbs__s2024
+[2026-11-15 09:57:24] DONE   K2R__resnet50__ccbs__s2024 | best ep 9 | val 0.9988 | test AUC 0.9896 | ext AUC 0.9289 | 3.68 min
+[2026-11-15 09:57:26] START  R2K__resnet50__lungmask__s2024
+[2026-11-15 10:02:16] DONE   R2K__resnet50__lungmask__s2024 | best ep 7 | val 0.9817 | test AUC 0.9827 | ext AUC 0.8718 | 2.59 min
+[2026-11-15 10:02:17] START  R2K__resnet50__lac__s2024
+[2026-11-15 10:07:44] DONE   R2K__resnet50__lac__s2024 | best ep 8 | val 0.9779 | test AUC 0.9839 | ext AUC 0.9142 | 2.78 min
+[2026-11-15 10:07:45] START  R2K__resnet50__ccbs__s2024
+[2026-11-15 10:12:38] DONE   R2K__resnet50__ccbs__s2024 | best ep 8 | val 0.9766 | test AUC 0.9809 | ext AUC 0.9367 | 2.87 min
+[2026-11-15 10:12:40] START  K2R__resnet50__anatoguard_lam0.1__s42
+[2026-11-15 10:16:09] DONE   K2R__resnet50__anatoguard_lam0.1__s42 | best ep 3 | val 0.9969 | test AUC 0.9894 | ext AUC 0.9180 | 2.03 min
+[2026-11-15 10:16:10] START  K2R__resnet50__anatoguard_lam0.25__s42
+[2026-11-15 10:20:29] DONE   K2R__resnet50__anatoguard_lam0.25__s42 | best ep 4 | val 0.9973 | test AUC 0.9886 | ext AUC 0.8831 | 2.28 min
+[2026-11-15 10:20:30] START  K2R__resnet50__anatoguard_lam1__s42
+[2026-11-15 10:24:40] DONE   K2R__resnet50__anatoguard_lam1__s42 | best ep 4 | val 0.9972 | test AUC 0.9786 | ext AUC 0.8671 | 2.27 min
+[2026-11-15 10:24:41] START  K2R__resnet50__anatoguard_lam2__s42
+[2026-11-15 10:31:32] DONE   K2R__resnet50__anatoguard_lam2__s42 | best ep 10 | val 0.9989 | test AUC 0.9852 | ext AUC 0.8829 | 3.79 min
+[2026-11-15 10:31:34] START  K2R__densenet121__lungmask__s42
+[2026-11-15 10:36:52] DONE   K2R__densenet121__lungmask__s42 | best ep 9 | val 0.9993 | test AUC 0.9930 | ext AUC 0.9575 | 4.67 min
+[2026-11-15 10:36:53] START  K2R__efficientnet_b0__lungmask__s42
+[2026-11-15 10:40:39] DONE   K2R__efficientnet_b0__lungmask__s42 | best ep 10 | val 0.9988 | test AUC 0.9928 | ext AUC 0.9369 | 3.22 min
+[2026-11-15 10:40:41] START  K2R__mobilenetv2__lungmask__s42
+[2026-11-15 10:42:09] DONE   K2R__mobilenetv2__lungmask__s42 | best ep 3 | val 0.9958 | test AUC 0.9905 | ext AUC 0.8973 | 1.24 min
+[2026-11-15 10:42:31] START  K2R__convnext_tiny__lungmask__s42
+[2026-11-15 10:49:26] DONE   K2R__convnext_tiny__lungmask__s42 | best ep 6 | val 0.9988 | test AUC 0.9933 | ext AUC 0.9250 | 3.92 min
+[2026-11-15 10:49:48] START  K2R__swin_tiny__lungmask__s42
+[2026-11-15 11:01:07] DONE   K2R__swin_tiny__lungmask__s42 | best ep 10 | val 0.9986 | test AUC 0.9840 | ext AUC 0.8922 | 6.32 min
+[2026-11-15 11:01:09] START  R2K__densenet121__lungmask__s42
+[2026-11-15 11:04:17] DONE   R2K__densenet121__lungmask__s42 | best ep 4 | val 0.9856 | test AUC 0.9878 | ext AUC 0.9052 | 2.64 min
+[2026-11-15 11:04:18] START  R2K__efficientnet_b0__lungmask__s42
+[2026-11-15 11:05:54] DONE   R2K__efficientnet_b0__lungmask__s42 | best ep 4 | val 0.9778 | test AUC 0.9811 | ext AUC 0.9307 | 1.41 min
+[2026-11-15 11:05:55] START  R2K__mobilenetv2__lungmask__s42
+[2026-11-15 11:07:15] DONE   R2K__mobilenetv2__lungmask__s42 | best ep 5 | val 0.9806 | test AUC 0.9810 | ext AUC 0.8885 | 1.18 min
+[2026-11-15 11:07:17] START  R2K__convnext_tiny__lungmask__s42
+[2026-11-15 11:11:49] DONE   R2K__convnext_tiny__lungmask__s42 | best ep 4 | val 0.9873 | test AUC 0.9872 | ext AUC 0.9634 | 2.7 min
+[2026-11-15 11:11:50] START  R2K__swin_tiny__lungmask__s42
+[2026-11-15 11:17:02] DONE   R2K__swin_tiny__lungmask__s42 | best ep 3 | val 0.9822 | test AUC 0.9830 | ext AUC 0.9258 | 3.0 min
+[2026-11-15 11:17:03] START  K2R__densenet121__lungmask__s1337
+[2026-11-15 11:20:08] DONE   K2R__densenet121__lungmask__s1337 | best ep 3 | val 0.9987 | test AUC 0.9889 | ext AUC 0.9149 | 2.64 min
+[2026-11-15 11:20:09] START  K2R__efficientnet_b0__lungmask__s1337
+[2026-11-15 11:22:20] DONE   K2R__efficientnet_b0__lungmask__s1337 | best ep 6 | val 0.9988 | test AUC 0.9883 | ext AUC 0.9242 | 1.97 min
+[2026-11-15 11:22:21] START  K2R__mobilenetv2__lungmask__s1337
+[2026-11-15 11:24:31] DONE   K2R__mobilenetv2__lungmask__s1337 | best ep 11 | val 0.9979 | test AUC 0.9863 | ext AUC 0.9243 | 2.0 min
+[2026-11-15 11:24:33] START  K2R__convnext_tiny__lungmask__s1337
+[2026-11-15 11:30:39] DONE   K2R__convnext_tiny__lungmask__s1337 | best ep 6 | val 0.9990 | test AUC 0.9944 | ext AUC 0.9364 | 3.68 min
+[2026-11-15 11:30:41] START  K2R__swin_tiny__lungmask__s1337
+[2026-11-15 11:39:02] DONE   K2R__swin_tiny__lungmask__s1337 | best ep 11 | val 0.9984 | test AUC 0.9901 | ext AUC 0.9208 | 6.4 min
+[2026-11-15 11:39:04] START  R2K__densenet121__lungmask__s1337
+[2026-11-15 11:41:33] DONE   R2K__densenet121__lungmask__s1337 | best ep 2 | val 0.9796 | test AUC 0.9850 | ext AUC 0.9410 | 2.05 min
+[2026-11-15 11:41:34] START  R2K__efficientnet_b0__lungmask__s1337
+[2026-11-15 11:43:30] DONE   R2K__efficientnet_b0__lungmask__s1337 | best ep 6 | val 0.9835 | test AUC 0.9861 | ext AUC 0.8986 | 1.74 min
+[2026-11-15 11:43:31] START  R2K__mobilenetv2__lungmask__s1337
+[2026-11-15 11:44:43] DONE   R2K__mobilenetv2__lungmask__s1337 | best ep 4 | val 0.9809 | test AUC 0.9785 | ext AUC 0.8527 | 1.05 min
+[2026-11-15 11:44:44] START  R2K__convnext_tiny__lungmask__s1337
+[2026-11-15 11:49:57] DONE   R2K__convnext_tiny__lungmask__s1337 | best ep 3 | val 0.9853 | test AUC 0.9888 | ext AUC 0.9431 | 2.38 min
+[2026-11-15 11:49:59] START  R2K__swin_tiny__lungmask__s1337
+[2026-11-15 11:55:23] DONE   R2K__swin_tiny__lungmask__s1337 | best ep 2 | val 0.9786 | test AUC 0.9781 | ext AUC 0.9060 | 2.61 min
+[2026-11-15 11:55:25] START  K2R__densenet121__lungmask__s2024
+[2026-11-15 12:00:58] DONE   K2R__densenet121__lungmask__s2024 | best ep 10 | val 0.9994 | test AUC 0.9923 | ext AUC 0.9429 | 4.99 min
+[2026-11-15 12:00:59] START  K2R__efficientnet_b0__lungmask__s2024
+[2026-11-15 12:02:59] DONE   K2R__efficientnet_b0__lungmask__s2024 | best ep 5 | val 0.9986 | test AUC 0.9911 | ext AUC 0.9336 | 1.8 min
+[2026-11-15 12:03:00] START  K2R__mobilenetv2__lungmask__s2024
+[2026-11-15 12:04:13] DONE   K2R__mobilenetv2__lungmask__s2024 | best ep 3 | val 0.9955 | test AUC 0.9843 | ext AUC 0.9043 | 1.07 min
+[2026-11-15 12:04:15] START  K2R__convnext_tiny__lungmask__s2024
+[2026-11-15 12:09:25] DONE   K2R__convnext_tiny__lungmask__s2024 | best ep 4 | val 0.9990 | test AUC 0.9954 | ext AUC 0.9223 | 3.02 min
+[2026-11-15 12:09:26] START  K2R__swin_tiny__lungmask__s2024
+[2026-11-15 12:18:32] DONE   K2R__swin_tiny__lungmask__s2024 | best ep 7 | val 0.9978 | test AUC 0.9850 | ext AUC 0.9135 | 5.06 min
+[2026-11-15 12:18:34] START  R2K__densenet121__lungmask__s2024
+[2026-11-15 12:21:53] DONE   R2K__densenet121__lungmask__s2024 | best ep 4 | val 0.9799 | test AUC 0.9839 | ext AUC 0.9434 | 2.63 min
+[2026-11-15 12:21:54] START  R2K__efficientnet_b0__lungmask__s2024
+[2026-11-15 12:23:11] DONE   R2K__efficientnet_b0__lungmask__s2024 | best ep 2 | val 0.9788 | test AUC 0.9835 | ext AUC 0.8589 | 1.1 min
+[2026-11-15 12:23:12] START  R2K__mobilenetv2__lungmask__s2024
+[2026-11-15 12:24:46] DONE   R2K__mobilenetv2__lungmask__s2024 | best ep 7 | val 0.9819 | test AUC 0.9811 | ext AUC 0.9222 | 1.39 min
+[2026-11-15 12:24:47] START  R2K__convnext_tiny__lungmask__s2024
+[2026-11-15 12:29:30] DONE   R2K__convnext_tiny__lungmask__s2024 | best ep 2 | val 0.9850 | test AUC 0.9891 | ext AUC 0.9605 | 2.07 min
+[2026-11-15 12:29:31] START  R2K__swin_tiny__lungmask__s2024
+[2026-11-15 12:35:25] DONE   R2K__swin_tiny__lungmask__s2024 | best ep 5 | val 0.9855 | test AUC 0.9853 | ext AUC 0.9505 | 3.79 min
+[2026-11-15 12:35:26] START  R2K__resnet50__erm_vb__s42
+[2026-11-15 12:35:26] VIEW-BALANCE R2K__resnet50__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 12:41:27] DONE   R2K__resnet50__erm_vb__s42 | best ep 12 | val 0.9785 | test AUC 0.9784 | ext AUC 0.9188 | 3.23 min
+[2026-11-15 12:41:27] START  R2K__densenet121__erm_vb__s42
+[2026-11-15 12:41:29] VIEW-BALANCE R2K__densenet121__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 12:43:59] DONE   R2K__densenet121__erm_vb__s42 | best ep 2 | val 0.9673 | test AUC 0.9697 | ext AUC 0.9324 | 2.13 min
+[2026-11-15 12:44:00] START  R2K__efficientnet_b0__erm_vb__s42
+[2026-11-15 12:44:00] VIEW-BALANCE R2K__efficientnet_b0__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 12:45:35] DONE   R2K__efficientnet_b0__erm_vb__s42 | best ep 3 | val 0.9702 | test AUC 0.9753 | ext AUC 0.9062 | 1.33 min
+[2026-11-15 12:45:36] START  R2K__mobilenetv2__erm_vb__s42
+[2026-11-15 12:45:36] VIEW-BALANCE R2K__mobilenetv2__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 12:47:01] DONE   R2K__mobilenetv2__erm_vb__s42 | best ep 5 | val 0.9609 | test AUC 0.9577 | ext AUC 0.8349 | 1.24 min
+[2026-11-15 12:47:03] START  R2K__convnext_tiny__erm_vb__s42
+[2026-11-15 12:47:03] VIEW-BALANCE R2K__convnext_tiny__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 12:52:40] DONE   R2K__convnext_tiny__erm_vb__s42 | best ep 6 | val 0.9780 | test AUC 0.9851 | ext AUC 0.9257 | 3.25 min
+[2026-11-15 12:52:41] START  R2K__swin_tiny__erm_vb__s42
+[2026-11-15 12:52:41] VIEW-BALANCE R2K__swin_tiny__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:02:30] DONE   R2K__swin_tiny__erm_vb__s42 | best ep 9 | val 0.9791 | test AUC 0.9848 | ext AUC 0.9488 | 5.27 min
+[2026-11-15 13:02:31] START  R2K__resnet50__erm_vb__s1337
+[2026-11-15 13:02:31] VIEW-BALANCE R2K__resnet50__erm_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:06:40] DONE   R2K__resnet50__erm_vb__s1337 | best ep 6 | val 0.9636 | test AUC 0.9721 | ext AUC 0.8809 | 2.38 min
+[2026-11-15 13:06:41] START  R2K__densenet121__erm_vb__s1337
+[2026-11-15 13:06:41] VIEW-BALANCE R2K__densenet121__erm_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:10:34] DONE   R2K__densenet121__erm_vb__s1337 | best ep 6 | val 0.9791 | test AUC 0.9859 | ext AUC 0.9116 | 3.42 min
+[2026-11-15 13:10:35] START  R2K__efficientnet_b0__erm_vb__s1337
+[2026-11-15 13:10:35] VIEW-BALANCE R2K__efficientnet_b0__erm_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:12:12] DONE   R2K__efficientnet_b0__erm_vb__s1337 | best ep 3 | val 0.9746 | test AUC 0.9825 | ext AUC 0.8416 | 1.34 min
+[2026-11-15 13:12:13] START  R2K__mobilenetv2__erm_vb__s1337
+[2026-11-15 13:12:13] VIEW-BALANCE R2K__mobilenetv2__erm_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:13:14] DONE   R2K__mobilenetv2__erm_vb__s1337 | best ep 2 | val 0.9635 | test AUC 0.9598 | ext AUC 0.8285 | 0.85 min
+[2026-11-15 13:13:16] START  R2K__convnext_tiny__erm_vb__s1337
+[2026-11-15 13:13:16] VIEW-BALANCE R2K__convnext_tiny__erm_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:16:36] DONE   R2K__convnext_tiny__erm_vb__s1337 | best ep 2 | val 0.9732 | test AUC 0.9738 | ext AUC 0.9119 | 2.09 min
+[2026-11-15 13:16:37] START  R2K__swin_tiny__erm_vb__s1337
+[2026-11-15 13:16:37] VIEW-BALANCE R2K__swin_tiny__erm_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:21:06] DONE   R2K__swin_tiny__erm_vb__s1337 | best ep 1 | val 0.9722 | test AUC 0.9755 | ext AUC 0.8848 | 2.26 min
+[2026-11-15 13:21:10] START  R2K__resnet50__erm_vb__s2024
+[2026-11-15 13:21:10] VIEW-BALANCE R2K__resnet50__erm_vb__s2024: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:26:43] DONE   R2K__resnet50__erm_vb__s2024 | best ep 9 | val 0.9800 | test AUC 0.9811 | ext AUC 0.8955 | 3.01 min
+[2026-11-15 13:26:45] START  R2K__densenet121__erm_vb__s2024
+[2026-11-15 13:26:47] VIEW-BALANCE R2K__densenet121__erm_vb__s2024: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:30:06] DONE   R2K__densenet121__erm_vb__s2024 | best ep 4 | val 0.9716 | test AUC 0.9837 | ext AUC 0.9145 | 2.77 min
+[2026-11-15 13:30:07] START  R2K__efficientnet_b0__erm_vb__s2024
+[2026-11-15 13:30:07] VIEW-BALANCE R2K__efficientnet_b0__erm_vb__s2024: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:31:52] DONE   R2K__efficientnet_b0__erm_vb__s2024 | best ep 4 | val 0.9632 | test AUC 0.9676 | ext AUC 0.8818 | 1.53 min
+[2026-11-15 13:31:53] START  R2K__mobilenetv2__erm_vb__s2024
+[2026-11-15 13:31:53] VIEW-BALANCE R2K__mobilenetv2__erm_vb__s2024: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-15 13:33:45] DONE   R2K__mobilenetv2__erm_vb__s2024 | best ep 8 | val 0.9798 | test AUC 0.9752 | ext AUC 0.8057 | 1.62 min
+[2026-11-15 13:33:47] START  R2K__convnext_tiny__erm_vb__s2024
+[2026-11-15 13:33:47] VIEW-BALANCE R2K__convnext_tiny__erm_vb__s2024: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 06:10:04] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-16 06:10:17] Loaded cache kermany: (5856, 256, 256)
+[2026-11-16 06:10:30] Loaded cache rsna: (8000, 256, 256)
+[2026-11-16 06:11:48] START  R2K__resnet50__rrr__s2024
+[2026-11-16 06:34:26] DONE   R2K__resnet50__rrr__s2024 | best ep 7 | val 0.6652 | test AUC 0.6452 | ext AUC 0.6203 | 22.24 min
+[2026-11-16 06:34:27] START  R2K__resnet50__anatoguard_vb__s42
+[2026-11-16 06:34:27] VIEW-BALANCE R2K__resnet50__anatoguard_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 06:38:38] DONE   R2K__resnet50__anatoguard_vb__s42 | best ep 9 | val 0.9766 | test AUC 0.9785 | ext AUC 0.8335 | 3.32 min
+[2026-11-16 06:38:39] START  R2K__resnet50__anatoguard_vb__s1337
+[2026-11-16 06:38:39] VIEW-BALANCE R2K__resnet50__anatoguard_vb__s1337: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 06:43:16] DONE   R2K__resnet50__anatoguard_vb__s1337 | best ep 11 | val 0.9770 | test AUC 0.9764 | ext AUC 0.8333 | 3.56 min
+[2026-11-16 06:43:17] START  R2K__resnet50__anatoguard_vb__s2024
+[2026-11-16 06:43:17] VIEW-BALANCE R2K__resnet50__anatoguard_vb__s2024: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 06:47:11] DONE   R2K__resnet50__anatoguard_vb__s2024 | best ep 8 | val 0.9738 | test AUC 0.9780 | ext AUC 0.9196 | 3.08 min
+[2026-11-16 06:47:13] START  K2R__resnet50__anatoguard_lam0.1__s1337
+[2026-11-16 06:50:35] DONE   K2R__resnet50__anatoguard_lam0.1__s1337 | best ep 5 | val 0.9986 | test AUC 0.9943 | ext AUC 0.8851 | 2.7 min
+[2026-11-16 06:50:36] START  K2R__resnet50__anatoguard_lam0.25__s1337
+[2026-11-16 06:57:01] DONE   K2R__resnet50__anatoguard_lam0.25__s1337 | best ep 13 | val 0.9985 | test AUC 0.9829 | ext AUC 0.9043 | 4.06 min
+[2026-11-16 06:57:02] START  K2R__resnet50__anatoguard_lam1__s1337
+[2026-11-16 07:03:39] DONE   K2R__resnet50__anatoguard_lam1__s1337 | best ep 13 | val 0.9988 | test AUC 0.9855 | ext AUC 0.8791 | 4.05 min
+[2026-11-16 07:03:40] START  K2R__resnet50__anatoguard_lam2__s1337
+[2026-11-16 07:08:51] DONE   K2R__resnet50__anatoguard_lam2__s1337 | best ep 8 | val 0.9989 | test AUC 0.9808 | ext AUC 0.8831 | 3.52 min
+[2026-11-16 07:08:52] START  K2R__resnet50__anatoguard_lam0.1__s2024
+[2026-11-16 07:13:50] DONE   K2R__resnet50__anatoguard_lam0.1__s2024 | best ep 7 | val 0.9984 | test AUC 0.9906 | ext AUC 0.9172 | 3.24 min
+[2026-11-16 07:13:51] START  K2R__resnet50__anatoguard_lam0.25__s2024
+[2026-11-16 07:20:16] DONE   K2R__resnet50__anatoguard_lam0.25__s2024 | best ep 11 | val 0.9994 | test AUC 0.9802 | ext AUC 0.9286 | 4.06 min
+[2026-11-16 07:20:17] START  K2R__resnet50__anatoguard_lam1__s2024
+[2026-11-16 07:27:24] DONE   K2R__resnet50__anatoguard_lam1__s2024 | best ep 13 | val 0.9994 | test AUC 0.9834 | ext AUC 0.8954 | 4.06 min
+[2026-11-16 07:27:25] START  K2R__resnet50__anatoguard_lam2__s2024
+[2026-11-16 07:34:33] DONE   K2R__resnet50__anatoguard_lam2__s2024 | best ep 9 | val 0.9994 | test AUC 0.9853 | ext AUC 0.8958 | 3.8 min
+[2026-11-16 07:34:33] All registered runs are complete.
+[2026-11-16 07:41:26] Summary + ZIP written: /content/drive/MyDrive/AnatoGuard_Pneumonia/AnatoGuard_results.zip (24 figures, 26 tables)
+[2026-11-16 09:08:34] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-16 09:08:46] Loaded cache kermany: (5856, 256, 256)
+[2026-11-16 09:08:56] Loaded cache rsna: (8000, 256, 256)
+[2026-11-16 09:10:41] ARCHIVED R2K__mobilenetv2__erm_vb__s42 (DONE.json without a readable preds.npz) to runs/_archive_incomplete/
+[2026-11-16 09:10:44] START  R2K__mobilenetv2__erm_vb__s42
+[2026-11-16 09:10:44] VIEW-BALANCE R2K__mobilenetv2__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 09:12:05] DONE   R2K__mobilenetv2__erm_vb__s42 | best ep 2 | val 0.9593 | test AUC 0.9713 | ext AUC 0.8462 | 1.19 min
+[2026-11-16 09:12:05] ARCHIVED R2K__convnext_tiny__erm_vb__s42 (DONE.json without a readable preds.npz) to runs/_archive_incomplete/
+[2026-11-16 09:12:07] START  R2K__convnext_tiny__erm_vb__s42
+[2026-11-16 09:12:07] VIEW-BALANCE R2K__convnext_tiny__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 09:16:39] DONE   R2K__convnext_tiny__erm_vb__s42 | best ep 5 | val 0.9681 | test AUC 0.9801 | ext AUC 0.8996 | 3.53 min
+[2026-11-16 09:16:39] ARCHIVED R2K__swin_tiny__erm_vb__s42 (DONE.json without a readable preds.npz) to runs/_archive_incomplete/
+[2026-11-16 09:16:46] START  R2K__swin_tiny__erm_vb__s42
+[2026-11-16 09:16:46] VIEW-BALANCE R2K__swin_tiny__erm_vb__s42: AP/y=0: w=2.62, AP/y=1: w=0.62, PA/y=0: w=0.64, PA/y=1: w=2.25
+[2026-11-16 09:25:17] DONE   R2K__swin_tiny__erm_vb__s42 | best ep 9 | val 0.9791 | test AUC 0.9848 | ext AUC 0.9488 | 6.03 min
+[2026-11-16 09:25:18] ARCHIVED K2R__resnet50__rrr__s42 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-16 09:25:21] START  K2R__resnet50__rrr__s42
+[2026-11-16 10:05:59] DONE   K2R__resnet50__rrr__s42 | best ep 4 | val 0.9954 | test AUC 0.9841 | ext AUC 0.8439 | 38.59 min
+[2026-11-16 10:06:00] ARCHIVED R2K__resnet50__rrr__s42 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-16 10:06:02] START  R2K__resnet50__rrr__s42
+[2026-11-16 10:42:19] DONE   R2K__resnet50__rrr__s42 | best ep 4 | val 0.9686 | test AUC 0.9623 | ext AUC 0.9187 | 33.45 min
+[2026-11-16 10:42:20] ARCHIVED K2R__resnet50__rrr__s1337 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-16 10:42:22] START  K2R__resnet50__rrr__s1337
+[2026-11-16 11:23:03] DONE   K2R__resnet50__rrr__s1337 | best ep 4 | val 0.9961 | test AUC 0.9854 | ext AUC 0.8668 | 38.46 min
+[2026-11-16 11:23:03] ARCHIVED R2K__resnet50__rrr__s1337 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-16 11:23:06] START  R2K__resnet50__rrr__s1337
+[2026-11-16 12:23:39] DONE   R2K__resnet50__rrr__s1337 | best ep 11 | val 0.9730 | test AUC 0.9701 | ext AUC 0.8535 | 55.76 min
+[2026-11-16 12:23:40] ARCHIVED K2R__resnet50__rrr__s2024 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-16 12:23:42] START  K2R__resnet50__rrr__s2024
+[2026-11-17 05:44:31] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-17 05:44:44] Loaded cache kermany: (5856, 256, 256)
+[2026-11-17 05:45:01] Loaded cache rsna: (8000, 256, 256)
+[2026-11-17 05:46:41] ARCHIVED K2R__resnet50__rrr__s2024 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-17 05:46:45] START  K2R__resnet50__rrr__s2024
+[2026-11-17 06:54:30] DONE   K2R__resnet50__rrr__s2024 | best ep 10 | val 0.9983 | test AUC 0.9857 | ext AUC 0.8447 | 63.63 min
+[2026-11-17 06:54:31] ARCHIVED R2K__resnet50__rrr__s2024 (rrr implementation 1 -> 2) to runs/_archive_rrr_impl1/
+[2026-11-17 06:54:33] START  R2K__resnet50__rrr__s2024
+[2026-11-17 07:49:28] DONE   R2K__resnet50__rrr__s2024 | best ep 9 | val 0.9740 | test AUC 0.9671 | ext AUC 0.8382 | 51.52 min
+[2026-11-17 07:49:28] All registered runs are complete.
+[2026-11-17 07:55:58] Summary + ZIP written: /content/drive/MyDrive/AnatoGuard_Pneumonia/AnatoGuard_results.zip (24 figures, 26 tables)
+[2026-11-17 09:55:16] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-17 09:55:29] Loaded cache kermany: (5856, 256, 256)
+[2026-11-17 09:55:40] Loaded cache rsna: (8000, 256, 256)
+[2026-11-17 09:57:35] START  K2R__resnet50__rrr_lam2__s42
+[2026-11-17 10:55:25] DONE   K2R__resnet50__rrr_lam2__s42 | best ep 9 | val 0.9973 | test AUC 0.9819 | ext AUC 0.8144 | 55.19 min
+[2026-11-17 10:55:27] START  R2K__resnet50__rrr_lam2__s42
+[2026-11-17 11:21:32] DONE   R2K__resnet50__rrr_lam2__s42 | best ep 2 | val 0.9452 | test AUC 0.9478 | ext AUC 0.7717 | 23.92 min
+[2026-11-17 11:21:37] START  K2R__resnet50__rrr_lam5__s42
+[2026-11-17 12:24:44] DONE   K2R__resnet50__rrr_lam5__s42 | best ep 10 | val 0.9956 | test AUC 0.9718 | ext AUC 0.7290 | 59.01 min
+[2026-11-17 12:24:47] START  R2K__resnet50__rrr_lam5__s42
+[2026-11-17 13:01:55] DONE   R2K__resnet50__rrr_lam5__s42 | best ep 5 | val 0.8976 | test AUC 0.9005 | ext AUC 0.7989 | 34.2 min
+[2026-11-17 13:01:56] All registered runs are complete.
+[2026-11-17 14:33:27] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-17 14:33:38] Loaded cache kermany: (5856, 256, 256)
+[2026-11-17 14:33:49] Loaded cache rsna: (8000, 256, 256)
+[2026-11-17 14:37:33] All registered runs are complete.
+[2026-11-17 14:47:09] Summary + ZIP written: /content/drive/MyDrive/AnatoGuard_Pneumonia/AnatoGuard_results.zip (25 figures, 27 tables)
+[2026-11-17 15:35:31] Session started | ROOT=/content/drive/MyDrive/AnatoGuard_Pneumonia
+[2026-11-17 15:35:46] Loaded cache kermany: (5856, 256, 256)
+[2026-11-17 15:36:00] Loaded cache rsna: (8000, 256, 256)
+[2026-11-17 15:41:24] All registered runs are complete.
+[2026-11-17 15:51:12] Summary + ZIP written: /content/drive/MyDrive/AnatoGuard_Pneumonia/AnatoGuard_results.zip (25 figures, 27 tables)

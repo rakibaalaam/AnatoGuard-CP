@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__swin_tiny__erm__s2024",
+  "direction": "R2K",
+  "backbone": "swin_tiny",
+  "method": "erm",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 9,
+  "best_val_auc": 0.9841777777777778,
+  "best_val_loss": 0.15075361728668213,
+  "epochs_run": 14,
+  "train_minutes": 5.47,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9863944444444445,
+  "ext_auc": 0.9469756738987509,
+  "finished": "2026-11-15T04:13:19"
+}

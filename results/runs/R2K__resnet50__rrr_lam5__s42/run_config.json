@@ -1,0 +1,12 @@
+{
+  "run_id": "R2K__resnet50__rrr_lam5__s42",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "rrr",
+  "seed": 42,
+  "lam": 5.0,
+  "tag": "_lam5",
+  "group": "rrr_lambda",
+  "protocol": 2,
+  "impl": 2
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__densenet121__erm__s2024",
+  "direction": "K2R",
+  "backbone": "densenet121",
+  "method": "erm",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 1,
+  "best_val_auc": 0.9975011685183188,
+  "best_val_loss": 0.06528986245393753,
+  "epochs_run": 6,
+  "train_minutes": 2.07,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9810103002410694,
+  "ext_auc": 0.878075,
+  "finished": "2026-11-15T02:40:08"
+}

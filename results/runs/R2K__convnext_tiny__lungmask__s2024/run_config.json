@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__convnext_tiny__lungmask__s2024",
+  "direction": "R2K",
+  "backbone": "convnext_tiny",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__mobilenetv2__lungmask__s2024",
+  "direction": "K2R",
+  "backbone": "mobilenetv2",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 3,
+  "best_val_auc": 0.9955236759788589,
+  "best_val_loss": 0.08552766591310501,
+  "epochs_run": 8,
+  "train_minutes": 1.07,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.984303090072321,
+  "ext_auc": 0.9043347222222221,
+  "finished": "2026-11-15T12:04:13"
+}

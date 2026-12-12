@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__convnext_tiny__anatoguard__s1337",
+  "direction": "R2K",
+  "backbone": "convnext_tiny",
+  "method": "anatoguard",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 5,
+  "best_val_auc": 0.9784777777777778,
+  "best_val_loss": 0.17274263501167297,
+  "epochs_run": 10,
+  "train_minutes": 3.17,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9868374999999999,
+  "ext_auc": 0.9688417707648478,
+  "finished": "2026-11-15T02:16:45"
+}

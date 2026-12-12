@@ -1,0 +1,106 @@
+{
+  "project": "AnatoGuard-CP",
+  "version": "1.6",
+  "split_seed": 2024,
+  "protocol": 2,
+  "img_cache": 256,
+  "img_size": 224,
+  "backbones": [
+    "resnet50",
+    "densenet121",
+    "efficientnet_b0",
+    "mobilenetv2",
+    "convnext_tiny",
+    "swin_tiny"
+  ],
+  "seeds": [
+    42,
+    1337,
+    2024
+  ],
+  "directions": [
+    "K2R",
+    "R2K"
+  ],
+  "epochs": 15,
+  "batch_size": 32,
+  "lr": 0.0002,
+  "head_lr_mult": 10.0,
+  "weight_decay": 0.05,
+  "warmup_epochs": 1,
+  "patience": 5,
+  "grad_clip": 1.0,
+  "label_smoothing": 0.0,
+  "select_metric": "val_loss",
+  "lambda_lac": 0.5,
+  "lac_ramp_epochs": 2,
+  "lac_mask_dilate": 5,
+  "ccbs_p": 0.5,
+  "ccbs_dilate": 9,
+  "ccbs_feather": 11,
+  "aug_rot_deg": 7.0,
+  "aug_scale": 0.08,
+  "aug_translate": 0.05,
+  "aug_brightness": 0.1,
+  "aug_contrast": 0.15,
+  "aug_gamma": 0.15,
+  "occl_dilate": 6,
+  "alphas": [
+    0.05,
+    0.1
+  ],
+  "ece_bins": 15,
+  "n_boot": 1000,
+  "fewshot_per_class": [
+    4,
+    9,
+    19,
+    39,
+    59,
+    99,
+    199
+  ],
+  "fewshot_reps": 100,
+  "rsna_n_per_class": 3000,
+  "rsna_n_hardneg": 1000,
+  "rsna_n_unlab": 1000,
+  "kermany_n_unlab": 1000,
+  "ablation_backbone": "resnet50",
+  "ablation_methods": [
+    "lungmask",
+    "lac",
+    "ccbs"
+  ],
+  "run_ablation": true,
+  "run_sensitivity": true,
+  "sensitivity_lambdas": [
+    0.1,
+    0.25,
+    1.0,
+    2.0
+  ],
+  "sensitivity_seeds": "all",
+  "run_lungmask_all_backbones": true,
+  "run_viewbalance": true,
+  "viewbal_ag_backbones": [
+    "resnet50"
+  ],
+  "run_rrr": true,
+  "rrr_backbones": [
+    "resnet50"
+  ],
+  "rrr_grad_scale": 128.0,
+  "rrr_micro_batch": 16,
+  "rrr_lambdas": [
+    2.0,
+    5.0
+  ],
+  "rrr_lambda_seeds": null,
+  "display_backbone": "resnet50",
+  "ckpt_sync_minutes": 8,
+  "max_session_hours": 11.3,
+  "keep_last_ckpt_after_done": false,
+  "seg_batch": 8,
+  "io_threads": 4,
+  "eval_batch": 64
+}

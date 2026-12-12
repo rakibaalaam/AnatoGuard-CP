@@ -1,0 +1,17 @@
+,direction,set,TS,method,ECE
+0,K2R,test,False,erm,0.057
+1,K2R,test,False,anatoguard,0.051
+2,K2R,test,True,erm,0.048
+3,K2R,test,True,anatoguard,0.047
+4,K2R,ext_test,False,erm,0.149
+5,K2R,ext_test,False,anatoguard,0.122
+6,K2R,ext_test,True,erm,0.123
+7,K2R,ext_test,True,anatoguard,0.107
+8,R2K,test,False,erm,0.024
+9,R2K,test,False,anatoguard,0.027
+10,R2K,test,True,erm,0.009
+11,R2K,test,True,anatoguard,0.01
+12,R2K,ext_test,False,erm,0.106
+13,R2K,ext_test,False,anatoguard,0.079
+14,R2K,ext_test,True,erm,0.072
+15,R2K,ext_test,True,anatoguard,0.038

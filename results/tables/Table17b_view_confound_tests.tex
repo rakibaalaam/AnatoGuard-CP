@@ -1,0 +1,40 @@
+\begin{table}
+\caption{Exploratory (post hoc) Wilcoxon signed-rank tests over matched (backbone, seed) pairs on the RSNA test set; delta = second − first method named in 'comparison' (written 'second vs first').}
+\label{tab:Table17b_view_confound_tests}
+\begin{tabular}{llllrrrrr}
+\toprule
+direction & role & comparison & metric & n\_pairs & mean\_first & mean\_second & delta & p \\
+\midrule
+K2R & external & AnatoGuard (LAC+CCBS) vs ERM baseline & AUC\_all & 18 & 0.910300 & 0.885900 & -0.024300 & 0.023700 \\
+K2R & external & AnatoGuard (LAC+CCBS) vs ERM baseline & AUC\_viewmatched & 18 & 0.811700 & 0.748500 & -0.063300 & 0.004700 \\
+K2R & external & AnatoGuard (LAC+CCBS) vs ERM baseline & ViewEnc\_normals & 18 & 0.900700 & 0.910500 & 0.009800 & 0.167400 \\
+K2R & external & Lung-masked input vs ERM baseline & AUC\_all & 18 & 0.910300 & 0.926500 & 0.016200 & 0.059900 \\
+K2R & external & Lung-masked input vs ERM baseline & AUC\_viewmatched & 18 & 0.811700 & 0.839700 & 0.028000 & 0.118700 \\
+K2R & external & Lung-masked input vs ERM baseline & ViewEnc\_normals & 18 & 0.900700 & 0.900600 & -0.000000 & 0.865000 \\
+K2R & external & AnatoGuard (LAC+CCBS) vs Lung-masked input & AUC\_all & 18 & 0.926500 & 0.885900 & -0.040600 & 0.000100 \\
+K2R & external & AnatoGuard (LAC+CCBS) vs Lung-masked input & AUC\_viewmatched & 18 & 0.839700 & 0.748500 & -0.091200 & 0.000100 \\
+K2R & external & AnatoGuard (LAC+CCBS) vs Lung-masked input & ViewEnc\_normals & 18 & 0.900600 & 0.910500 & 0.009900 & 0.167400 \\
+K2R & external & RRR-style input-gradient constraint vs ERM baseline & AUC\_all & 3 & 0.912800 & 0.851800 & -0.061000 & 0.250000 \\
+K2R & external & RRR-style input-gradient constraint vs ERM baseline & AUC\_viewmatched & 3 & 0.812200 & 0.725800 & -0.086300 & 0.250000 \\
+K2R & external & RRR-style input-gradient constraint vs ERM baseline & ViewEnc\_normals & 3 & 0.873800 & 0.753700 & -0.120100 & 0.250000 \\
+R2K & internal & AnatoGuard (LAC+CCBS) vs ERM baseline & AUC\_all & 18 & 0.981000 & 0.982100 & 0.001100 & 0.264500 \\
+R2K & internal & AnatoGuard (LAC+CCBS) vs ERM baseline & AUC\_viewmatched & 18 & 0.960300 & 0.963100 & 0.002700 & 0.154000 \\
+R2K & internal & AnatoGuard (LAC+CCBS) vs ERM baseline & ViewEnc\_normals & 18 & 0.752100 & 0.695700 & -0.056500 & 0.018200 \\
+R2K & internal & Lung-masked input vs ERM baseline & AUC\_all & 18 & 0.981000 & 0.984000 & 0.003000 & 0.002800 \\
+R2K & internal & Lung-masked input vs ERM baseline & AUC\_viewmatched & 18 & 0.960300 & 0.966600 & 0.006200 & 0.004700 \\
+R2K & internal & Lung-masked input vs ERM baseline & ViewEnc\_normals & 18 & 0.752100 & 0.728200 & -0.024000 & 0.346500 \\
+R2K & internal & AnatoGuard (LAC+CCBS) vs Lung-masked input & AUC\_all & 18 & 0.984000 & 0.982100 & -0.001900 & 0.023700 \\
+R2K & internal & AnatoGuard (LAC+CCBS) vs Lung-masked input & AUC\_viewmatched & 18 & 0.966600 & 0.963100 & -0.003500 & 0.059900 \\
+R2K & internal & AnatoGuard (LAC+CCBS) vs Lung-masked input & ViewEnc\_normals & 18 & 0.728200 & 0.695700 & -0.032500 & 0.264500 \\
+R2K & internal & RRR-style input-gradient constraint vs ERM baseline & AUC\_all & 3 & 0.976600 & 0.966500 & -0.010100 & 0.250000 \\
+R2K & internal & RRR-style input-gradient constraint vs ERM baseline & AUC\_viewmatched & 3 & 0.949800 & 0.928800 & -0.021000 & 0.250000 \\
+R2K & internal & RRR-style input-gradient constraint vs ERM baseline & ViewEnc\_normals & 3 & 0.706700 & 0.775900 & 0.069200 & 0.250000 \\
+R2K & internal & ERM + view balancing vs ERM baseline & AUC\_all & 18 & 0.981000 & 0.976700 & -0.004300 & 0.013900 \\
+R2K & internal & ERM + view balancing vs ERM baseline & AUC\_viewmatched & 18 & 0.960300 & 0.959400 & -0.000900 & 0.865000 \\
+R2K & internal & ERM + view balancing vs ERM baseline & ViewEnc\_normals & 18 & 0.752100 & 0.496300 & -0.255900 & 0.000000 \\
+R2K & internal & AnatoGuard + view balancing vs AnatoGuard (LAC+CCBS) & AUC\_all & 3 & 0.981500 & 0.977700 & -0.003900 & 0.250000 \\
+R2K & internal & AnatoGuard + view balancing vs AnatoGuard (LAC+CCBS) & AUC\_viewmatched & 3 & 0.959600 & 0.960500 & 0.000800 & 1.000000 \\
+R2K & internal & AnatoGuard + view balancing vs AnatoGuard (LAC+CCBS) & ViewEnc\_normals & 3 & 0.657600 & 0.472000 & -0.185500 & 0.250000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__densenet121__lungmask__s2024",
+  "direction": "R2K",
+  "backbone": "densenet121",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 4,
+  "best_val_auc": 0.9798999999999999,
+  "best_val_loss": 0.16325721144676208,
+  "epochs_run": 9,
+  "train_minutes": 2.63,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9838597222222222,
+  "ext_auc": 0.9434253780407627,
+  "finished": "2026-11-15T12:21:53"
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__swin_tiny__anatoguard__s1337",
+  "direction": "R2K",
+  "backbone": "swin_tiny",
+  "method": "anatoguard",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 2,
+  "best_val_auc": 0.9750388888888889,
+  "best_val_loss": 0.1714344471693039,
+  "epochs_run": 7,
+  "train_minutes": 2.82,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9795222222222222,
+  "ext_auc": 0.9160694718387025,
+  "finished": "2026-11-15T02:24:53"
+}

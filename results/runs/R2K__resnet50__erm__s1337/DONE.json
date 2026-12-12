@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__resnet50__erm__s1337",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "erm",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 9,
+  "best_val_auc": 0.9757722222222223,
+  "best_val_loss": 0.20975136756896973,
+  "epochs_run": 14,
+  "train_minutes": 3.11,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9783236111111111,
+  "ext_auc": 0.8516820074512383,
+  "finished": "2026-11-14T10:21:19"
+}

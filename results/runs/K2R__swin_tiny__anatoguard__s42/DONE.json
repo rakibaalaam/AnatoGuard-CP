@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__swin_tiny__anatoguard__s42",
+  "direction": "K2R",
+  "backbone": "swin_tiny",
+  "method": "anatoguard",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 10,
+  "best_val_auc": 0.9974652141085103,
+  "best_val_loss": 0.05419895052909851,
+  "epochs_run": 15,
+  "train_minutes": 6.99,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9457703265395573,
+  "ext_auc": 0.8833236111111112,
+  "finished": "2026-11-14T08:14:03"
+}

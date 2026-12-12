@@ -1,0 +1,12 @@
+**RRR-style input-gradient constraint at the matched λ and at higher λ, with LAC only (λ = 0.5) on the same seed(s) as reference (exploratory check added in v1.6; mean over seeds). pen_first / pen_best / pen_last = the run's own training penalty (share of attribution energy outside the lungs: input gradients for RRR, CAM for LAC) at the first epoch, the selected epoch and the last epoch.**
+
+| direction   | backbone   | method                |   lam |   n_seeds |   AUC_test |   AUC_ext_test |   LAR_test |   LAR_ext_test |   SRI_test |   pen_first |   pen_best |   pen_last |   best_epoch |
+|:------------|:-----------|:----------------------|------:|----------:|-----------:|---------------:|-----------:|---------------:|-----------:|------------:|-----------:|-----------:|-------------:|
+| K2R         | ResNet-50  | LAC only (CAM)        |   0.5 |         1 |      0.981 |          0.909 |      0.889 |          0.738 |      0.021 |       0.471 |      0.052 |      0.019 |            5 |
+| K2R         | ResNet-50  | RRR (input gradients) |   0.5 |         1 |      0.984 |          0.844 |      0.239 |          0.201 |      0.578 |       0.505 |      0.624 |      0.677 |            4 |
+| K2R         | ResNet-50  | RRR (input gradients) |   2   |         1 |      0.982 |          0.814 |      0.289 |          0.272 |      0.662 |       0.514 |      0.465 |      0.299 |            9 |
+| K2R         | ResNet-50  | RRR (input gradients) |   5   |         1 |      0.972 |          0.729 |      0.26  |          0.339 |      0.317 |       0.521 |      0.193 |      0.144 |           10 |
+| R2K         | ResNet-50  | LAC only (CAM)        |   0.5 |         1 |      0.983 |          0.937 |      0.794 |          0.72  |      0     |       0.515 |      0.137 |      0.07  |            5 |
+| R2K         | ResNet-50  | RRR (input gradients) |   0.5 |         1 |      0.962 |          0.919 |      0.335 |          0.386 |      0.4   |       0.569 |      0.472 |      0.551 |            4 |
+| R2K         | ResNet-50  | RRR (input gradients) |   2   |         1 |      0.948 |          0.772 |      0.295 |          0.347 |      0.785 |       0.563 |      0.545 |      0.808 |            2 |
+| R2K         | ResNet-50  | RRR (input gradients) |   5   |         1 |      0.901 |          0.799 |      0.088 |          0.124 |      0.274 |       0.568 |      0.816 |      0.77  |            5 |

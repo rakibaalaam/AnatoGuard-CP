@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__efficientnet_b0__erm__s42",
+  "direction": "R2K",
+  "backbone": "efficientnet_b0",
+  "method": "erm",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 2,
+  "best_val_auc": 0.97555,
+  "best_val_loss": 0.20286764204502106,
+  "epochs_run": 7,
+  "train_minutes": 1.1,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9802500000000001,
+  "ext_auc": 0.9251150558842867,
+  "finished": "2026-11-14T08:34:42"
+}

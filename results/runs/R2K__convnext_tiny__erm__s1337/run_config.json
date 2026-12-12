@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__convnext_tiny__erm__s1337",
+  "direction": "R2K",
+  "backbone": "convnext_tiny",
+  "method": "erm",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2
+}

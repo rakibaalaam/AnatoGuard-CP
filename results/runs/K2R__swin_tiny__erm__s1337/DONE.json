@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__swin_tiny__erm__s1337",
+  "direction": "K2R",
+  "backbone": "swin_tiny",
+  "method": "erm",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 1,
+  "best_val_auc": 0.9973753280839894,
+  "best_val_loss": 0.05929505452513695,
+  "epochs_run": 6,
+  "train_minutes": 2.7,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9916831032215648,
+  "ext_auc": 0.8367388888888888,
+  "finished": "2026-11-14T10:02:32"
+}

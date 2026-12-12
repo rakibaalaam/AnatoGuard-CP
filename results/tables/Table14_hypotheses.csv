@@ -1,0 +1,6 @@
+Hypothesis,Statement,n_pairs,mean_ERM,mean_AnatoGuard,delta,p,Supported,Note
+H1,"AnatoGuard increases lung attribution (LAR, internal test)",36.0,0.439,0.8776,0.4386,0.0,Yes,
+H2,"AnatoGuard lowers shortcut reliance (SRI, internal test)",36.0,0.6131,0.0839,-0.5293,0.0,Yes,SRI is clipped at 0; Table12 also gives the unclipped SRI_raw and AUC_occ
+H3,AnatoGuard improves external AUROC (both directions),36.0,0.912,0.8994,-0.0126,0.0797,No,raw AUROC; Table17 gives the view-matched AUROC on RSNA
+H4,AnatoGuard shrinks the external conformal coverage gap (α=0.10),36.0,0.3057,0.305,-0.0007,0.9687,No,
+H5,Few-shot target recalibration restores nominal coverage (α=0.10),,18.0,18.0,,,Yes,"mean_* = smallest labelled target budget n (both classes) with a finite quantile; referral rate at that n: ERM 26%, AnatoGuard 30%"

@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__densenet121__lungmask__s42",
+  "direction": "K2R",
+  "backbone": "densenet121",
+  "method": "lungmask",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 9,
+  "best_val_auc": 0.9993348434185453,
+  "best_val_loss": 0.029267754405736923,
+  "epochs_run": 14,
+  "train_minutes": 4.67,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9930418584264739,
+  "ext_auc": 0.9574541666666667,
+  "finished": "2026-11-15T10:36:52"
+}

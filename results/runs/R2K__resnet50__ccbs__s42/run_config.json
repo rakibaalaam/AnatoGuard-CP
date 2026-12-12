@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__resnet50__ccbs__s42",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "ccbs",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "ablation",
+  "protocol": 2
+}

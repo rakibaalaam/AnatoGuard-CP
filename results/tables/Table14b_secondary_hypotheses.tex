@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Secondary hypotheses H6–H9 (registered in v1.4 before the additional runs): paired Wilcoxon signed-rank tests over matched (backbone, seed) pairs, Holm-corrected as one family; delta = new − reference.}
+\label{tab:Table14b_secondary_hypotheses}
+\begin{tabular}{llrrrrrlrl}
+\toprule
+Hypothesis & Statement & n & mean\_reference & mean\_new & delta & p & Note & p\_Holm & Supported \\
+\midrule
+H6 & Lung-masked input improves external AUROC over ERM (both directions) & 36 & 0.912000 & 0.922000 & 0.009900 & 0.091500 & paired over direction × backbone × seed & 0.091500 & No \\
+H7 & View-balanced training lowers view encoding among RSNA normals (RSNA → Kermany, RSNA test) & 18 & 0.752100 & 0.496300 & -0.255900 & 0.000000 &  & 0.000000 & Yes \\
+H8 & View-balanced training improves external AUROC (RSNA → Kermany) & 18 & 0.913800 & 0.891100 & -0.022700 & 0.006600 &  & 0.013200 & No \\
+H9 & With lung-only input the score still separates AP from PA normal films (view encoding > 0.5; Kermany → RSNA) & 18 & 0.500000 & 0.900600 & 0.400600 & 0.000000 & one-sample Wilcoxon against 0.5; mean\_reference = chance & 0.000000 & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}

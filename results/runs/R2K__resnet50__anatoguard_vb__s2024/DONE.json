@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__resnet50__anatoguard_vb__s2024",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "anatoguard_vb",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "viewbal",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 8,
+  "best_val_auc": 0.9738,
+  "best_val_loss": 0.21072396636009216,
+  "epochs_run": 13,
+  "train_minutes": 3.08,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9780375,
+  "ext_auc": 0.9195704580319964,
+  "finished": "2026-11-16T06:47:11"
+}

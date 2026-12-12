@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__mobilenetv2__lungmask__s42",
+  "direction": "R2K",
+  "backbone": "mobilenetv2",
+  "method": "lungmask",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 5,
+  "best_val_auc": 0.9805777777777778,
+  "best_val_loss": 0.17353293299674988,
+  "epochs_run": 10,
+  "train_minutes": 1.18,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9809833333333334,
+  "ext_auc": 0.8884944115713347,
+  "finished": "2026-11-15T11:07:15"
+}

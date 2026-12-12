@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__convnext_tiny__erm_vb__s2024",
+  "direction": "R2K",
+  "backbone": "convnext_tiny",
+  "method": "erm_vb",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "viewbal",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 1,
+  "best_val_auc": 0.9717888888888889,
+  "best_val_loss": 0.1914970874786377,
+  "epochs_run": 6,
+  "train_minutes": 1.79,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9800972222222222,
+  "ext_auc": 0.9270929213236906,
+  "finished": "2026-11-15T13:37:13"
+}

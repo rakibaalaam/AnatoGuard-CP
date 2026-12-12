@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__densenet121__erm_vb__s2024",
+  "direction": "R2K",
+  "backbone": "densenet121",
+  "method": "erm_vb",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "viewbal",
+  "protocol": 2
+}

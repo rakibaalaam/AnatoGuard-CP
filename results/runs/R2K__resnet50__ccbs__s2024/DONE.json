@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__resnet50__ccbs__s2024",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "ccbs",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "ablation",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 8,
+  "best_val_auc": 0.97655,
+  "best_val_loss": 0.1928507685661316,
+  "epochs_run": 13,
+  "train_minutes": 2.87,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.980925,
+  "ext_auc": 0.9366535174227482,
+  "finished": "2026-11-15T10:12:38"
+}

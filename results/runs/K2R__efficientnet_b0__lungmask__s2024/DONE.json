@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__efficientnet_b0__lungmask__s2024",
+  "direction": "K2R",
+  "backbone": "efficientnet_b0",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 5,
+  "best_val_auc": 0.9986337324272822,
+  "best_val_loss": 0.0584576278924942,
+  "epochs_run": 10,
+  "train_minutes": 1.8,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9911023449484988,
+  "ext_auc": 0.9335611111111111,
+  "finished": "2026-11-15T12:02:59"
+}

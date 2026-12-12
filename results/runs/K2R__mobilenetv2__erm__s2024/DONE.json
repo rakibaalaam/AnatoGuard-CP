@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__mobilenetv2__erm__s2024",
+  "direction": "K2R",
+  "backbone": "mobilenetv2",
+  "method": "erm",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 9,
+  "best_val_auc": 0.9991011397547909,
+  "best_val_loss": 0.042354971170425415,
+  "epochs_run": 14,
+  "train_minutes": 1.85,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9831251369712909,
+  "ext_auc": 0.9340291666666666,
+  "finished": "2026-11-15T02:52:08"
+}

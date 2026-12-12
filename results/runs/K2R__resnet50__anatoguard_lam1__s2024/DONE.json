@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__resnet50__anatoguard_lam1__s2024",
+  "direction": "K2R",
+  "backbone": "resnet50",
+  "method": "anatoguard",
+  "seed": 2024,
+  "lam": 1.0,
+  "tag": "_lam1",
+  "group": "sensitivity",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 13,
+  "best_val_auc": 0.9993887750332578,
+  "best_val_loss": 0.03301708400249481,
+  "epochs_run": 15,
+  "train_minutes": 4.06,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9833771641463949,
+  "ext_auc": 0.8954444444444445,
+  "finished": "2026-11-16T07:27:24"
+}

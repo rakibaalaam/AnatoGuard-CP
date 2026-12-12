@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__resnet50__lungmask__s1337",
+  "direction": "K2R",
+  "backbone": "resnet50",
+  "method": "lungmask",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "ablation",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 13,
+  "best_val_auc": 0.9991730485744076,
+  "best_val_loss": 0.03724236413836479,
+  "epochs_run": 15,
+  "train_minutes": 3.83,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9927405215866755,
+  "ext_auc": 0.9393722222222223,
+  "finished": "2026-11-15T05:03:10"
+}

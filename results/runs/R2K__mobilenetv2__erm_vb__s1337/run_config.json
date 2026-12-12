@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__mobilenetv2__erm_vb__s1337",
+  "direction": "R2K",
+  "backbone": "mobilenetv2",
+  "method": "erm_vb",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "viewbal",
+  "protocol": 2
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__densenet121__erm__s42",
+  "direction": "R2K",
+  "backbone": "densenet121",
+  "method": "erm",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 2,
+  "best_val_auc": 0.9734333333333334,
+  "best_val_loss": 0.19014780223369598,
+  "epochs_run": 7,
+  "train_minutes": 2.08,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9794333333333334,
+  "ext_auc": 0.9624917817225509,
+  "finished": "2026-11-14T08:28:52"
+}

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "AnatoGuard-CP: anatomy-guided training and shift-aware conformal triage for pneumonia detection on chest X-rays"
+type: software
+version: "1.6"
+date-released: "2026-11-18"
+license: MIT
+repository-code: "https://github.com/rakibaalaam/AnatoGuard-CP"
+authors:
+  - given-names: Rakibul
+    family-names: Alam
+    affiliation: "Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia"
+  - given-names: "Md. Shohel"
+    family-names: Sayeed
+    affiliation: "Centre for Intelligent Cloud Computing, Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia"
+  - given-names: "Siti Fatimah"
+    family-names: "Abdul Razak"
+    affiliation: "Centre for Intelligent Cloud Computing, Faculty of Information Science and Technology, Multimedia University, Melaka, Malaysia"
+keywords:
+  - pneumonia
+  - chest X-ray
+  - shortcut learning
+  - conformal prediction
+  - external validation
+preferred-citation:
+  type: article
+  title: "Lung Constraints Change Where Pneumonia Classifiers Look but Not How They Transfer: A Bidirectional Pediatric-Adult Chest X-Ray Audit with Conformal Triage"
+  authors:
+    - given-names: Rakibul
+      family-names: Alam
+    - given-names: "Md. Shohel"
+      family-names: Sayeed
+    - given-names: "Siti Fatimah"
+      family-names: "Abdul Razak"
+  journal: 
+  year: 2026
+  notes: "Manuscript under review."

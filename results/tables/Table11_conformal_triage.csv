@@ -1,0 +1,49 @@
+direction,set,alpha,variant,method,Coverage_mean,Coverage_std,Cov_Normal_mean,Cov_Normal_std,Cov_Pneumonia_mean,Cov_Pneumonia_std,AvgSetSize_mean,AvgSetSize_std,ReferRate_mean,ReferRate_std,SelectiveAcc_mean,SelectiveAcc_std
+K2R,ext_test,0.05,AdaBN + Mondrian (source cal),AnatoGuard (LAC+CCBS),0.691,0.0392,0.5193,0.1122,0.8628,0.0446,0.8342,0.0307,0.1658,0.0307,0.8286,0.042
+K2R,ext_test,0.05,AdaBN + Mondrian (source cal),ERM baseline,0.6468,0.0632,0.4156,0.1401,0.8781,0.0402,0.7794,0.0711,0.2206,0.0711,0.8312,0.0576
+K2R,ext_test,0.05,Marginal (source cal),AnatoGuard (LAC+CCBS),0.6607,0.0503,0.5475,0.1097,0.7739,0.0818,0.7564,0.0497,0.2436,0.0497,0.8736,0.0379
+K2R,ext_test,0.05,Marginal (source cal),ERM baseline,0.6076,0.1082,0.4267,0.2311,0.7885,0.1472,0.719,0.1302,0.281,0.1302,0.8539,0.1059
+K2R,ext_test,0.05,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.6854,0.0579,0.6283,0.1277,0.7425,0.0982,0.7824,0.0597,0.2176,0.0597,0.876,0.0302
+K2R,ext_test,0.05,Mondrian (source cal),ERM baseline,0.6366,0.114,0.5301,0.204,0.7431,0.168,0.734,0.1348,0.266,0.1348,0.8743,0.0903
+K2R,ext_test,0.05,Mondrian (target recal.),AnatoGuard (LAC+CCBS),0.9409,0.008,0.9551,0.0117,0.9268,0.0111,1.4175,0.0937,0.4175,0.0937,0.8972,0.016
+K2R,ext_test,0.05,Mondrian (target recal.),ERM baseline,0.9417,0.0105,0.9568,0.0125,0.9267,0.0126,1.3112,0.085,0.3112,0.085,0.9142,0.0198
+K2R,ext_test,0.1,AdaBN + Mondrian (source cal),AnatoGuard (LAC+CCBS),0.608,0.0446,0.4375,0.1168,0.7785,0.0545,0.7126,0.0381,0.2874,0.0381,0.8529,0.0394
+K2R,ext_test,0.1,AdaBN + Mondrian (source cal),ERM baseline,0.5568,0.0572,0.3168,0.1329,0.7968,0.0624,0.6394,0.0632,0.3606,0.0632,0.8719,0.054
+K2R,ext_test,0.1,Marginal (source cal),AnatoGuard (LAC+CCBS),0.506,0.0766,0.3834,0.1117,0.6285,0.1314,0.57,0.0821,0.43,0.0821,0.8877,0.0376
+K2R,ext_test,0.1,Marginal (source cal),ERM baseline,0.4717,0.1132,0.2636,0.2096,0.6797,0.1802,0.5362,0.1377,0.4638,0.1377,0.8905,0.0894
+K2R,ext_test,0.1,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.5307,0.0905,0.4556,0.1505,0.6058,0.1423,0.5971,0.0961,0.4029,0.0961,0.8884,0.0347
+K2R,ext_test,0.1,Mondrian (source cal),ERM baseline,0.5024,0.1332,0.4058,0.2069,0.599,0.2038,0.5532,0.1484,0.4468,0.1484,0.9138,0.0656
+K2R,ext_test,0.1,Mondrian (target recal.),AnatoGuard (LAC+CCBS),0.8949,0.0072,0.9025,0.01,0.8873,0.0108,1.2049,0.0845,0.2049,0.0845,0.8659,0.022
+K2R,ext_test,0.1,Mondrian (target recal.),ERM baseline,0.8971,0.0099,0.9085,0.0127,0.8856,0.0129,1.1394,0.0682,0.1394,0.0682,0.8796,0.0168
+K2R,test,0.05,Marginal (source cal),AnatoGuard (LAC+CCBS),0.8703,0.0264,0.6757,0.0711,0.987,0.0086,0.9163,0.0191,0.0837,0.0191,0.9497,0.0152
+K2R,test,0.05,Marginal (source cal),ERM baseline,0.8253,0.0352,0.5548,0.0975,0.9876,0.0089,0.8654,0.0379,0.1346,0.0379,0.9539,0.0182
+K2R,test,0.05,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.8889,0.0243,0.7317,0.0608,0.9832,0.0081,0.9305,0.0267,0.0695,0.0267,0.9554,0.0092
+K2R,test,0.05,Mondrian (source cal),ERM baseline,0.8608,0.024,0.66,0.0634,0.9813,0.0066,0.892,0.0298,0.108,0.0298,0.9653,0.0162
+K2R,test,0.1,Marginal (source cal),AnatoGuard (LAC+CCBS),0.8099,0.023,0.5772,0.0798,0.9496,0.0251,0.8428,0.0212,0.1572,0.0212,0.961,0.0121
+K2R,test,0.1,Marginal (source cal),ERM baseline,0.7505,0.0302,0.3972,0.1025,0.9625,0.0186,0.772,0.0299,0.228,0.0299,0.9722,0.0097
+K2R,test,0.1,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.8238,0.0243,0.6254,0.0575,0.9429,0.0153,0.8559,0.0256,0.1441,0.0256,0.9625,0.011
+K2R,test,0.1,Mondrian (source cal),ERM baseline,0.7918,0.0242,0.5411,0.0694,0.9423,0.0122,0.808,0.0266,0.192,0.0266,0.9801,0.0099
+R2K,ext_test,0.05,AdaBN + Mondrian (source cal),AnatoGuard (LAC+CCBS),0.8427,0.0289,0.9177,0.0456,0.7976,0.0692,1.0959,0.0739,0.0959,0.0739,0.8251,0.0364
+R2K,ext_test,0.05,AdaBN + Mondrian (source cal),ERM baseline,0.8631,0.0357,0.8821,0.053,0.8517,0.0508,1.0869,0.0545,0.0869,0.0545,0.8505,0.0358
+R2K,ext_test,0.05,Marginal (source cal),AnatoGuard (LAC+CCBS),0.8462,0.0584,0.9247,0.0519,0.799,0.1132,1.132,0.1103,0.139,0.1009,0.823,0.0731
+R2K,ext_test,0.05,Marginal (source cal),ERM baseline,0.8672,0.0428,0.8511,0.127,0.8768,0.089,1.1261,0.0839,0.1261,0.0839,0.8461,0.0558
+R2K,ext_test,0.05,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.8578,0.0482,0.8941,0.0803,0.836,0.1011,1.1195,0.12,0.1245,0.1145,0.8383,0.0605
+R2K,ext_test,0.05,Mondrian (source cal),ERM baseline,0.863,0.0442,0.7821,0.1605,0.9115,0.076,1.1086,0.0713,0.1086,0.0713,0.8453,0.0523
+R2K,ext_test,0.05,Mondrian (target recal.),AnatoGuard (LAC+CCBS),0.9521,0.009,0.9639,0.019,0.945,0.0159,1.3756,0.135,0.3756,0.135,0.9188,0.0267
+R2K,ext_test,0.05,Mondrian (target recal.),ERM baseline,0.9499,0.0101,0.9561,0.0178,0.9462,0.0133,1.3498,0.1326,0.3498,0.1326,0.9185,0.0271
+R2K,ext_test,0.1,AdaBN + Mondrian (source cal),AnatoGuard (LAC+CCBS),0.7171,0.0443,0.8593,0.0728,0.6318,0.0982,0.871,0.0587,0.129,0.0587,0.8255,0.0563
+R2K,ext_test,0.1,AdaBN + Mondrian (source cal),ERM baseline,0.731,0.06,0.797,0.0708,0.6915,0.0988,0.8507,0.0546,0.1493,0.0546,0.859,0.0352
+R2K,ext_test,0.1,Marginal (source cal),AnatoGuard (LAC+CCBS),0.6373,0.0931,0.7904,0.0863,0.5454,0.176,0.747,0.1056,0.253,0.1056,0.8569,0.0864
+R2K,ext_test,0.1,Marginal (source cal),ERM baseline,0.6678,0.0675,0.6413,0.1945,0.6838,0.1819,0.7672,0.075,0.2328,0.075,0.8727,0.0678
+R2K,ext_test,0.1,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.6593,0.1069,0.7783,0.1038,0.5879,0.2047,0.7739,0.1231,0.2261,0.1231,0.855,0.0822
+R2K,ext_test,0.1,Mondrian (source cal),ERM baseline,0.6862,0.0681,0.6104,0.1856,0.7316,0.1827,0.7881,0.076,0.2119,0.076,0.872,0.0598
+R2K,ext_test,0.1,Mondrian (target recal.),AnatoGuard (LAC+CCBS),0.9102,0.0097,0.9283,0.0209,0.8993,0.0187,1.2044,0.1197,0.2044,0.1197,0.8842,0.0235
+R2K,ext_test,0.1,Mondrian (target recal.),ERM baseline,0.9073,0.0163,0.9245,0.0282,0.897,0.0181,1.1948,0.1122,0.1948,0.1122,0.8828,0.0254
+R2K,test,0.05,Marginal (source cal),AnatoGuard (LAC+CCBS),0.9515,0.0069,0.9669,0.0126,0.9361,0.0136,1.0292,0.0288,0.0317,0.0258,0.9513,0.0055
+R2K,test,0.05,Marginal (source cal),ERM baseline,0.9509,0.0061,0.9675,0.0123,0.9344,0.0118,1.035,0.0226,0.035,0.0226,0.9492,0.0058
+R2K,test,0.05,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.9525,0.0083,0.9587,0.0112,0.9463,0.0093,1.032,0.0346,0.0339,0.0326,0.952,0.0068
+R2K,test,0.05,Mondrian (source cal),ERM baseline,0.9493,0.0059,0.9519,0.0116,0.9467,0.0077,1.0331,0.0195,0.0331,0.0195,0.9476,0.0057
+R2K,test,0.1,Marginal (source cal),AnatoGuard (LAC+CCBS),0.9023,0.0102,0.9154,0.0229,0.8892,0.0189,0.9404,0.0204,0.0596,0.0204,0.9597,0.0131
+R2K,test,0.1,Marginal (source cal),ERM baseline,0.8952,0.0079,0.9102,0.0202,0.8802,0.0183,0.9337,0.0153,0.0663,0.0153,0.9589,0.0101
+R2K,test,0.1,Mondrian (source cal),AnatoGuard (LAC+CCBS),0.903,0.0117,0.9097,0.0146,0.8963,0.0163,0.9414,0.0227,0.0586,0.0227,0.9595,0.0132
+R2K,test,0.1,Mondrian (source cal),ERM baseline,0.8968,0.0092,0.8994,0.0137,0.8942,0.0134,0.9359,0.0168,0.0641,0.0168,0.9584,0.0104

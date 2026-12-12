@@ -1,0 +1,13 @@
+direction,method,subset,LAR,AUC_occ,SRI
+K2R,anatoguard,all,0.918,0.531,0.16
+K2R,anatoguard,better_half,0.92,0.536,0.175
+K2R,anatoguard,worse_half,0.916,0.521,0.157
+K2R,erm,all,0.436,0.905,0.829
+K2R,erm,better_half,0.449,0.908,0.835
+K2R,erm,worse_half,0.424,0.894,0.809
+R2K,anatoguard,all,0.82,0.41,0.016
+R2K,anatoguard,better_half,0.848,0.397,0.018
+R2K,anatoguard,worse_half,0.792,0.418,0.015
+R2K,erm,all,0.476,0.54,0.154
+R2K,erm,better_half,0.498,0.532,0.132
+R2K,erm,worse_half,0.454,0.522,0.143

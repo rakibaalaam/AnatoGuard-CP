@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__densenet121__anatoguard__s42",
+  "direction": "K2R",
+  "backbone": "densenet121",
+  "method": "anatoguard",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 3,
+  "best_val_auc": 0.9989393449106533,
+  "best_val_loss": 0.04274837672710419,
+  "epochs_run": 8,
+  "train_minutes": 2.84,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9693403462634231,
+  "ext_auc": 0.8816555555555555,
+  "finished": "2026-11-14T07:31:03"
+}

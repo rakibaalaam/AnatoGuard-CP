@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Leakage audit: patient-ID overlap and image-level near-duplicates (64×64 thumbnail NCC) between splits.}
+\label{tab:Table02_leakage_audit}
+\begin{tabular}{lllrrrrr}
+\toprule
+Dataset & Split A & Split B & Images A & Patient-ID overlap & Median max-NCC & Near-duplicates (NCC ≥ 0.98) & Exact duplicates (NCC ≥ 0.999) \\
+\midrule
+Kermany & test & train & 624 & 0 & 0.904300 & 0 & 0 \\
+Kermany & test & val & 624 & 0 & 0.885900 & 0 & 0 \\
+Kermany & test & cal & 624 & 0 & 0.888100 & 0 & 0 \\
+Kermany & val & train & 527 & 0 & 0.904100 & 0 & 0 \\
+Kermany & cal & train & 577 & 0 & 0.905700 & 0 & 0 \\
+RSNA & test & train & 1200 & 0 & 0.894400 & 0 & 0 \\
+RSNA & test & val & 1200 & 0 & 0.871100 & 0 & 0 \\
+RSNA & test & cal & 1200 & 0 & 0.870800 & 0 & 0 \\
+RSNA & val & train & 600 & 0 & 0.894300 & 0 & 0 \\
+RSNA & cal & train & 600 & 0 & 0.893400 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

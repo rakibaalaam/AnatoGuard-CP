@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__mobilenetv2__anatoguard__s1337",
+  "direction": "K2R",
+  "backbone": "mobilenetv2",
+  "method": "anatoguard",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 8,
+  "best_val_auc": 0.9993887750332578,
+  "best_val_loss": 0.0362766869366169,
+  "epochs_run": 13,
+  "train_minutes": 1.89,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9638724523339908,
+  "ext_auc": 0.9023569444444445,
+  "finished": "2026-11-14T09:42:21"
+}

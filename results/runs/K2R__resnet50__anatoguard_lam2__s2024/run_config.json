@@ -1,0 +1,11 @@
+{
+  "run_id": "K2R__resnet50__anatoguard_lam2__s2024",
+  "direction": "K2R",
+  "backbone": "resnet50",
+  "method": "anatoguard",
+  "seed": 2024,
+  "lam": 2.0,
+  "tag": "_lam2",
+  "group": "sensitivity",
+  "protocol": 2
+}

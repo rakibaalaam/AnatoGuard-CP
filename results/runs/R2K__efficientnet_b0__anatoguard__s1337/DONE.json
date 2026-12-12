@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__efficientnet_b0__anatoguard__s1337",
+  "direction": "R2K",
+  "backbone": "efficientnet_b0",
+  "method": "anatoguard",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 3,
+  "best_val_auc": 0.9789277777777778,
+  "best_val_loss": 0.1575687974691391,
+  "epochs_run": 8,
+  "train_minutes": 1.36,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9794125,
+  "ext_auc": 0.9299474030243262,
+  "finished": "2026-11-14T10:36:29"
+}

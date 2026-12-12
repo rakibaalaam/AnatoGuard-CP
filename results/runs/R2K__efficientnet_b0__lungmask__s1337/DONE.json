@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__efficientnet_b0__lungmask__s1337",
+  "direction": "R2K",
+  "backbone": "efficientnet_b0",
+  "method": "lungmask",
+  "seed": 1337,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 6,
+  "best_val_auc": 0.9834777777777778,
+  "best_val_loss": 0.1733916848897934,
+  "epochs_run": 11,
+  "train_minutes": 1.74,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9860944444444444,
+  "ext_auc": 0.8985645408722333,
+  "finished": "2026-11-15T11:43:30"
+}

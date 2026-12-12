@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Datasets, splits and class balance (patient-disjoint).}
+\label{tab:Table01_datasets}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Dataset & Split & Images & Patients & Normal/neg (n) & Pneumonia/opacity (n) & Prevalence (\%) & Mean lung area (\%) & Mask fallbacks \\
+\midrule
+Kermany (pediatric) & train & 4128 & 2122 & 1078 & 3050 & 73.900000 & 35.200000 & 8 \\
+Kermany (pediatric) & val & 527 & 264 & 146 & 381 & 72.300000 & 34.800000 & 0 \\
+Kermany (pediatric) & cal & 577 & 264 & 125 & 452 & 78.300000 & 35.500000 & 0 \\
+Kermany (pediatric) & test & 624 & 431 & 234 & 390 & 62.500000 & 36.600000 & 1 \\
+RSNA (adult) & train & 3600 & 3600 & 1800 & 1800 & 50.000000 & 29.600000 & 12 \\
+RSNA (adult) & val & 600 & 600 & 300 & 300 & 50.000000 & 29.800000 & 1 \\
+RSNA (adult) & cal & 600 & 600 & 300 & 300 & 50.000000 & 29.500000 & 2 \\
+RSNA (adult) & test & 1200 & 1200 & 600 & 600 & 50.000000 & 29.700000 & 2 \\
+RSNA (adult) & hardneg & 1000 & 1000 & 1000 & 0 & 0.000000 & 28.700000 & 1 \\
+RSNA (adult) & unlab & 1000 & 1000 & 836 & 164 & 16.400000 & 29.500000 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}

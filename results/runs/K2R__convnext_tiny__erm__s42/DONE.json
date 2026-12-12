@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__convnext_tiny__erm__s42",
+  "direction": "K2R",
+  "backbone": "convnext_tiny",
+  "method": "erm",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 3,
+  "best_val_auc": 0.9986876640419947,
+  "best_val_loss": 0.039169177412986755,
+  "epochs_run": 8,
+  "train_minutes": 3.06,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.993058294981372,
+  "ext_auc": 0.9156944444444444,
+  "finished": "2026-11-14T07:44:25"
+}

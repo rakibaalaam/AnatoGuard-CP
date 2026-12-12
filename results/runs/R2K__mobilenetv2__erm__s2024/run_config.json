@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__mobilenetv2__erm__s2024",
+  "direction": "R2K",
+  "backbone": "mobilenetv2",
+  "method": "erm",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2
+}

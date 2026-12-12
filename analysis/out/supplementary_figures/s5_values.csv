@@ -1,0 +1,9 @@
+,direction,set,method,AURC
+0,K2R,test,erm,0.012
+1,K2R,test,anatoguard,0.011
+2,K2R,ext_test,erm,0.066
+3,K2R,ext_test,anatoguard,0.091
+4,R2K,test,erm,0.011
+5,R2K,test,anatoguard,0.008
+6,R2K,ext_test,erm,0.106
+7,R2K,ext_test,anatoguard,0.085

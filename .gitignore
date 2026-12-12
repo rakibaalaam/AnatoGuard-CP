@@ -1,0 +1,12 @@
+# datasets, caches and model weights are never committed
+data/
+cache/
+*.npz
+*.pt
+*.pth
+*.ckpt
+kaggle.json
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db

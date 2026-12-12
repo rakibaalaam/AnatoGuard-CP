@@ -1,0 +1,11 @@
+{
+  "run_id": "K2R__resnet50__rrr__s42",
+  "direction": "K2R",
+  "backbone": "resnet50",
+  "method": "rrr",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "comparison",
+  "protocol": 2
+}

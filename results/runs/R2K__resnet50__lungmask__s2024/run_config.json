@@ -1,0 +1,11 @@
+{
+  "run_id": "R2K__resnet50__lungmask__s2024",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "ablation",
+  "protocol": 2
+}

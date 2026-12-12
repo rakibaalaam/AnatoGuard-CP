@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__resnet50__erm__s42",
+  "direction": "K2R",
+  "backbone": "resnet50",
+  "method": "erm",
+  "seed": 42,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 8,
+  "best_val_auc": 0.9993528206234495,
+  "best_val_loss": 0.055559247732162476,
+  "epochs_run": 13,
+  "train_minutes": 3.33,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9888395792241946,
+  "ext_auc": 0.9106986111111112,
+  "finished": "2026-11-14T07:16:10"
+}

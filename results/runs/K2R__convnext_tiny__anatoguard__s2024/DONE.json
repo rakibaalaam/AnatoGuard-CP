@@ -1,0 +1,22 @@
+{
+  "run_id": "K2R__convnext_tiny__anatoguard__s2024",
+  "direction": "K2R",
+  "backbone": "convnext_tiny",
+  "method": "anatoguard",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 14,
+  "best_val_auc": 0.9972854420594686,
+  "best_val_loss": 0.05487118288874626,
+  "epochs_run": 15,
+  "train_minutes": 5.41,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9633136094674556,
+  "ext_auc": 0.8845736111111112,
+  "finished": "2026-11-15T03:10:39"
+}

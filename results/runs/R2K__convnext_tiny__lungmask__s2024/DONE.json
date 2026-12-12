@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__convnext_tiny__lungmask__s2024",
+  "direction": "R2K",
+  "backbone": "convnext_tiny",
+  "method": "lungmask",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "baseline",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 2,
+  "best_val_auc": 0.9849611111111112,
+  "best_val_loss": 0.14530448615550995,
+  "epochs_run": 7,
+  "train_minutes": 2.07,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9890736111111111,
+  "ext_auc": 0.9604646066184528,
+  "finished": "2026-11-15T12:29:30"
+}

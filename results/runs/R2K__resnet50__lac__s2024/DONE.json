@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__resnet50__lac__s2024",
+  "direction": "R2K",
+  "backbone": "resnet50",
+  "method": "lac",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "ablation",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 8,
+  "best_val_auc": 0.9779333333333334,
+  "best_val_loss": 0.1696961671113968,
+  "epochs_run": 13,
+  "train_minutes": 2.78,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.98395,
+  "ext_auc": 0.9141573526188912,
+  "finished": "2026-11-15T10:07:44"
+}

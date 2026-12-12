@@ -1,0 +1,22 @@
+{
+  "run_id": "R2K__mobilenetv2__erm__s2024",
+  "direction": "R2K",
+  "backbone": "mobilenetv2",
+  "method": "erm",
+  "seed": 2024,
+  "lam": 0.5,
+  "tag": "",
+  "group": "main",
+  "protocol": 2,
+  "select_metric": "val_loss",
+  "best_epoch": 6,
+  "best_val_auc": 0.9796944444444444,
+  "best_val_loss": 0.1962970793247223,
+  "epochs_run": 11,
+  "train_minutes": 1.27,
+  "fp32_batches": 0,
+  "skipped_batches": 0,
+  "test_auc": 0.9772222222222223,
+  "ext_auc": 0.8687376725838264,
+  "finished": "2026-11-15T03:51:37"
+}
