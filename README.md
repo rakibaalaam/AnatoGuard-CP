@@ -22,7 +22,6 @@ The study trains pneumonia classifiers on pediatric chest X-rays (Kermany) and t
 | `ANALYSIS_PLAN.md` | Extract of the analysis plan: hypotheses H1–H9, settings fixed before training, version notes and the post hoc analyses of the revision |
 | `analysis/` | Scripts of the revision analyses (mixed model with variance components and t(5) inference, weighted conformal prediction and its weight diagnostics, view-by-class re-splits, patient-level bootstrap, operating points at the source threshold, occlusion-setting robustness of the SRI, mask-quality halves, near-duplicate threshold check) and of the manuscript figures (`make_figures.py`, `make_figure3_cam.py`, `make_supp_figures.py`), with their outputs in `analysis/out/` and `analysis/sri_robustness.csv` |
 | `VALUE_TRACE.md` | Which file and script each table, figure and number of the manuscript and its supplement comes from |
-| `tools/verify_refs.py` | The check of the manuscript's references against Crossref and the proceedings pages |
 
 Not included: the images (see *Data* below), model checkpoints (about 5 GB) and per-image predictions (`preds.npz`, about 270 MB). The notebook regenerates all of them. The authors can share the predictions on request. The scripts in `analysis/` read the notebook's output folder (`MyDrive/AnatoGuard_Pneumonia/`, passed as the first argument), so they need these files; `sri_robustness.py` also needs the ResNet-50 checkpoints.
 
